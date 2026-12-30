@@ -7,6 +7,14 @@ es:'Señalización|Números y letras|Acabado|Carácter|Solicitar presupuesto|Cer
 fr:'Signalétique|Chiffres et lettres|Finition|Caractère|Demander un devis|Fermer|Collections|Laiton mat|Laiton vieilli|Noir|Blanc|Laiton mat martelé|Laiton vieilli martelé|Laiton satiné|Doré|Argenté',
 it:'Segnaletica|Numeri e lettere|Finitura|Carattere|Richiedi un preventivo|Chiudi|Collezioni|Ottone opaco|Ottone anticato|Nero|Bianco|Ottone opaco martellato|Ottone anticato martellato|Ottone satinato|Oro|Argento'
 };
+const customSizes={
+ pl:['Litery i cyfry na zamówienie','Wysokość','Grubość mosiądzu'],
+ en:['Made-to-order letters and numbers','Height','Brass thickness'],
+ de:['Buchstaben und Ziffern nach Maß','Höhe','Messingstärke'],
+ es:['Letras y números a medida','Altura','Espesor del latón'],
+ fr:['Lettres et chiffres sur mesure','Hauteur','Épaisseur du laiton'],
+ it:['Lettere e numeri su misura','Altezza','Spessore dell’ottone']
+};
 const $=id=>document.getElementById(id),dialog=$('hwDialog'),src=h=>'/assets/numery/'+h+'.jpg';
 const keys=['MB','AB','BLK','WH','HMB','HAB','SB','G','S'];
 const symbols=[...'0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ-/→↑«'];
@@ -25,7 +33,11 @@ function render(){
  const {name,colors}=model;
  if(active!==name){active=name;finish=Object.keys(colors)[0];symbol='2'}
  const label=k=>t[7+keys.indexOf(k)]+(k.length>1&&!k.startsWith('H')?' · '+k:'');
- $('hwContent').innerHTML='<div class="hw-photo" id="numScene"></div><div class="hw-info"><p class="hw-k">'+t[1]+'</p><h2 id="hwName">'+name+'</h2><div id="numPick"><div><label for="numFinish">'+t[2]+'</label><select id="numFinish">'+Object.keys(colors).map(k=>'<option value="'+k+'">'+label(k)+'</option>').join('')+'</select></div></div><div id="numPreview"></div><a id="numMail" class="button button-primary">'+t[4]+'</a></div>';
+ const [custom,height,thickness]=customSizes[lang]||customSizes.pl;
+ const dimensions=['COCO','DARCY'].includes(name)
+  ? '<p class="num-dimensions">'+custom+'<br><span>'+height+' 50–800 mm</span> <span>'+thickness+' 5 mm</span></p>'
+  : '';
+ $('hwContent').innerHTML='<div class="hw-photo" id="numScene"></div><div class="hw-info"><p class="hw-k">'+t[1]+'</p><h2 id="hwName">'+name+'</h2>'+dimensions+'<div id="numPick"><div><label for="numFinish">'+t[2]+'</label><select id="numFinish">'+Object.keys(colors).map(k=>'<option value="'+k+'">'+label(k)+'</option>').join('')+'</select></div></div><div id="numPreview"></div><a id="numMail" class="button button-primary">'+t[4]+'</a></div>';
  const selector=$('numFinish');selector.value=finish;
  function display(){
   const hash=colors[finish].chars[symbol],text=name+' · '+label(finish)+(hash?' · '+symbol:'');

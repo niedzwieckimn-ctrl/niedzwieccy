@@ -9,3 +9,7 @@
 #numPick>div:first-child:last-child{grid-column:1/-1}
 #hwGrid a:focus-visible,#hwNav a:focus-visible{outline:2px solid #876535}
 @media(max-width:760px){#hwContent .hw-photo img{height:27dvh}#hwContent .hw-info{padding-top:1rem}#hwContent h2{font-size:1.75rem}#numPick{grid-template-columns:minmax(0,1fr) 5.2rem;gap:.45rem;margin:0 0 .45rem}#numPick select{padding:.35rem}#numPick label{font-size:.84rem}#numPreview img{height:28dvh}.hardware h1{font-size:clamp(1.95rem,7.8vw,2.7rem)}#hwGrid a:last-child{grid-column:1/-1}#hwGrid a:last-child figure{aspect-ratio:1.85}}
+
+#hwContent .num-dimensions{font-size:.94rem;line-height:1.55;margin:.6rem 0;color:#614f39}
+.num-dimensions span{display:inline-block;margin-inline-end:1rem;color:#322c25}
+@media(max-width:760px){#hwContent .num-dimensions{font-size:.84rem;margin:.35rem 0}.num-dimensions span{margin-inline-end:.65rem}}
