@@ -1,7 +1,7 @@
 const catalogTranslations = {
   pl: {
     metaTitle: "Uchwyty z mosiądzu do mebli i gałki | Niedźwieccy",
-    metaDescription: "Porównaj uchwyty z mosiądzu do mebli i gałki. Sprawdź wymiary, rozstawy otworów i wykończenia na kartach technicznych. Zapytaj o wycenę wybranego modelu.",
+    metaDescription: "Porównaj uchwyty z mosiądzu i gałki meblowe. Sprawdź wymiary, rozstawy i wykończenia. Sprzedaż wyłącznie przez dystrybutorów. Zobacz, gdzie kupić.",
     skip: "Przejdź do katalogu", menu: "Menu", language: "Język", navHome: "Strona główna", navCollection: "Kolekcja", navB2b: "Współpraca B2B", navContact: "Kontakt",
     kicker: "KATALOG ONLINE · 2026", title: "Pełna kolekcja. Jeden detal od właściwego wyboru.", lead: "Przeglądaj modele, kody, wymiary i warianty wykończeń. Kliknij kartę, aby zobaczyć ją w dużym formacie.", download: "Pobierz katalog PDF", contact: "Zapytaj o kolekcję",
     finishesTitle: "Wykończenia", finishesLead: "Od szczotkowanego mosiądzu po czerń i patynę.", browserKicker: "MODELE I KARTY TECHNICZNE", browserTitle: "Wybierz model", searchLabel: "Szukaj modelu lub kodu", searchPlaceholder: "Szukaj np. WINSOR lub CH010", result: "Wyświetlam {visible} z {total} kart", open: "Otwórz kartę", empty: "Nie znaleziono modelu. Spróbuj wpisać nazwę lub kod CH.",
