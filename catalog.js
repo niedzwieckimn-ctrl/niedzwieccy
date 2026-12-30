@@ -5,7 +5,7 @@ const catalogTranslations = {
     skip: "Przejdź do katalogu", menu: "Menu", language: "Język", navHome: "Strona główna", navCollection: "Kolekcja", navB2b: "Współpraca B2B", navContact: "Kontakt",
     kicker: "KATALOG ONLINE · 2026", title: "Pełna kolekcja. Jeden detal od właściwego wyboru.", lead: "Przeglądaj modele, kody, wymiary i warianty wykończeń. Kliknij kartę, aby zobaczyć ją w dużym formacie.", download: "Pobierz katalog PDF", contact: "Zapytaj o kolekcję",
     finishesTitle: "Wykończenia", finishesLead: "Od szczotkowanego mosiądzu po czerń i patynę.", browserKicker: "MODELE I KARTY TECHNICZNE", browserTitle: "Wybierz model", searchLabel: "Szukaj modelu lub kodu", searchPlaceholder: "Szukaj np. WINSOR lub CH010", result: "Wyświetlam {visible} z {total} kart", open: "Otwórz kartę", empty: "Nie znaleziono modelu. Spróbuj wpisać nazwę lub kod CH.",
-    ctaKicker: "DLA PROJEKTANTÓW · PRODUCENTÓW · DYSTRYBUTORÓW", ctaTitle: "Potrzebujesz próbek, wyceny lub wsparcia w wyborze?", ctaButton: "Porozmawiajmy o projekcie", askProduct: "Zapytaj o ten model", rights: "Wszelkie prawa zastrzeżone.", backTop: "Na górę", closeLabel: "Zamknij", prevLabel: "Poprzedni model", nextLabel: "Następny model"
+    ctaKicker: "DLA PROJEKTANTÓW · PRODUCENTÓW · DYSTRYBUTORÓW", ctaTitle: "Potrzebujesz próbek, wyceny lub wsparcia w wyborze?", ctaButton: "Porozmawiajmy o projekcie", whereToBuy: "Gdzie kupić?", askProduct: "Zapytaj o ten model", rights: "Wszelkie prawa zastrzeżone.", backTop: "Na górę", closeLabel: "Zamknij", prevLabel: "Poprzedni model", nextLabel: "Następny model"
   },
   de: {
     metaTitle: "Niedźwieccy Katalog — Griffe aus massivem Messing",
@@ -13,7 +13,7 @@ const catalogTranslations = {
     skip: "Zum Katalog", menu: "Menü", language: "Sprache", navHome: "Startseite", navCollection: "Kollektion", navB2b: "B2B-Partnerschaft", navContact: "Kontakt",
     kicker: "ONLINE-KATALOG · 2026", title: "Die ganze Kollektion. Nur ein Detail von der richtigen Wahl entfernt.", lead: "Entdecken Sie Modelle, Artikelnummern, Maße und Oberflächen. Öffnen Sie eine Karte für die große Ansicht.", download: "PDF-Katalog laden", contact: "Kollektion anfragen",
     finishesTitle: "Oberflächen", finishesLead: "Von gebürstetem Messing bis Schwarz und Antikfinish.", browserKicker: "MODELLE UND TECHNISCHE DATEN", browserTitle: "Modell auswählen", searchLabel: "Modell oder Code suchen", searchPlaceholder: "Z. B. WINSOR oder CH010", result: "{visible} von {total} Karten", open: "Karte öffnen", empty: "Kein Modell gefunden. Suchen Sie nach Name oder CH-Code.",
-    ctaKicker: "FÜR PLANER · HERSTELLER · VERTRIEBSPARTNER", ctaTitle: "Benötigen Sie Muster, ein Angebot oder Hilfe bei der Auswahl?", ctaButton: "Projekt besprechen", askProduct: "Dieses Modell anfragen", rights: "Alle Rechte vorbehalten.", backTop: "Nach oben", closeLabel: "Schließen", prevLabel: "Vorheriges Modell", nextLabel: "Nächstes Modell"
+    ctaKicker: "FÜR PLANER · HERSTELLER · VERTRIEBSPARTNER", ctaTitle: "Benötigen Sie Muster, ein Angebot oder Hilfe bei der Auswahl?", ctaButton: "Projekt besprechen", whereToBuy: "Wo kaufen?", askProduct: "Dieses Modell anfragen", rights: "Alle Rechte vorbehalten.", backTop: "Nach oben", closeLabel: "Schließen", prevLabel: "Vorheriges Modell", nextLabel: "Nächstes Modell"
   },
   en: {
     metaTitle: "Niedźwieccy catalogue — solid brass hardware",
@@ -21,7 +21,7 @@ const catalogTranslations = {
     skip: "Skip to catalogue", menu: "Menu", language: "Language", navHome: "Home", navCollection: "Collection", navB2b: "B2B partnership", navContact: "Contact",
     kicker: "ONLINE CATALOGUE · 2026", title: "The full collection. One detail away from the right choice.", lead: "Browse models, product codes, dimensions and finishes. Open any card for a large-format view.", download: "Download PDF catalogue", contact: "Ask about the collection",
     finishesTitle: "Finishes", finishesLead: "From brushed brass to black and antique patina.", browserKicker: "MODELS AND TECHNICAL SHEETS", browserTitle: "Choose a model", searchLabel: "Search by model or code", searchPlaceholder: "Try WINSOR or CH010", result: "Showing {visible} of {total} cards", open: "Open sheet", empty: "No model found. Try a name or CH code.",
-    ctaKicker: "FOR DESIGNERS · MAKERS · DISTRIBUTORS", ctaTitle: "Need samples, a quote or help choosing?", ctaButton: "Let’s discuss your project", askProduct: "Ask about this model", rights: "All rights reserved.", backTop: "Back to top", closeLabel: "Close", prevLabel: "Previous model", nextLabel: "Next model"
+    ctaKicker: "FOR DESIGNERS · MAKERS · DISTRIBUTORS", ctaTitle: "Need samples, a quote or help choosing?", ctaButton: "Let’s discuss your project", whereToBuy: "Where to buy", askProduct: "Ask about this model", rights: "All rights reserved.", backTop: "Back to top", closeLabel: "Close", prevLabel: "Previous model", nextLabel: "Next model"
   },
   es: {
     metaTitle: "Catálogo Niedźwieccy — herrajes de latón macizo",
@@ -29,7 +29,7 @@ const catalogTranslations = {
     skip: "Ir al catálogo", menu: "Menú", language: "Idioma", navHome: "Inicio", navCollection: "Colección", navB2b: "Colaboración B2B", navContact: "Contacto",
     kicker: "CATÁLOGO ONLINE · 2026", title: "Toda la colección. A un detalle de la elección correcta.", lead: "Explora modelos, códigos, medidas y acabados. Abre cualquier ficha para verla en gran formato.", download: "Descargar catálogo PDF", contact: "Consultar la colección",
     finishesTitle: "Acabados", finishesLead: "Del latón cepillado al negro y la pátina antigua.", browserKicker: "MODELOS Y FICHAS TÉCNICAS", browserTitle: "Elige un modelo", searchLabel: "Buscar modelo o código", searchPlaceholder: "Prueba WINSOR o CH010", result: "Mostrando {visible} de {total} fichas", open: "Abrir ficha", empty: "No se encontró ningún modelo. Prueba un nombre o código CH.",
-    ctaKicker: "PARA DISEÑADORES · FABRICANTES · DISTRIBUIDORES", ctaTitle: "¿Necesitas muestras, presupuesto o ayuda para elegir?", ctaButton: "Hablemos del proyecto", askProduct: "Consultar este modelo", rights: "Todos los derechos reservados.", backTop: "Volver arriba", closeLabel: "Cerrar", prevLabel: "Modelo anterior", nextLabel: "Modelo siguiente"
+    ctaKicker: "PARA DISEÑADORES · FABRICANTES · DISTRIBUIDORES", ctaTitle: "¿Necesitas muestras, presupuesto o ayuda para elegir?", ctaButton: "Hablemos del proyecto", whereToBuy: "Dónde comprar", askProduct: "Consultar este modelo", rights: "Todos los derechos reservados.", backTop: "Volver arriba", closeLabel: "Cerrar", prevLabel: "Modelo anterior", nextLabel: "Modelo siguiente"
   },
   fr: {
     metaTitle: "Catalogue Niedźwieccy — quincaillerie en laiton massif",
@@ -37,7 +37,7 @@ const catalogTranslations = {
     skip: "Aller au catalogue", menu: "Menu", language: "Langue", navHome: "Accueil", navCollection: "Collection", navB2b: "Partenariat B2B", navContact: "Contact",
     kicker: "CATALOGUE EN LIGNE · 2026", title: "Toute la collection. Un détail vous sépare du bon choix.", lead: "Parcourez les modèles, références, dimensions et finitions. Ouvrez une fiche pour l’afficher en grand format.", download: "Télécharger le catalogue PDF", contact: "Demander la collection",
     finishesTitle: "Finitions", finishesLead: "Du laiton brossé au noir et à la patine antique.", browserKicker: "MODÈLES ET FICHES TECHNIQUES", browserTitle: "Choisir un modèle", searchLabel: "Rechercher un modèle ou une référence", searchPlaceholder: "Essayez WINSOR ou CH010", result: "{visible} fiches sur {total}", open: "Ouvrir la fiche", empty: "Aucun modèle trouvé. Essayez un nom ou un code CH.",
-    ctaKicker: "POUR DESIGNERS · FABRICANTS · DISTRIBUTEURS", ctaTitle: "Besoin d’échantillons, d’un devis ou d’aide pour choisir ?", ctaButton: "Parlons de votre projet", askProduct: "Demander ce modèle", rights: "Tous droits réservés.", backTop: "Haut de page", closeLabel: "Fermer", prevLabel: "Modèle précédent", nextLabel: "Modèle suivant"
+    ctaKicker: "POUR DESIGNERS · FABRICANTS · DISTRIBUTEURS", ctaTitle: "Besoin d’échantillons, d’un devis ou d’aide pour choisir ?", ctaButton: "Parlons de votre projet", whereToBuy: "Où acheter ?", askProduct: "Demander ce modèle", rights: "Tous droits réservés.", backTop: "Haut de page", closeLabel: "Fermer", prevLabel: "Modèle précédent", nextLabel: "Modèle suivant"
   },
   it: {
     metaTitle: "Catalogo Niedźwieccy — ferramenta in ottone massiccio",
@@ -45,7 +45,7 @@ const catalogTranslations = {
     skip: "Vai al catalogo", menu: "Menu", language: "Lingua", navHome: "Home", navCollection: "Collezione", navB2b: "Partnership B2B", navContact: "Contatti",
     kicker: "CATALOGO ONLINE · 2026", title: "L’intera collezione. Un dettaglio dalla scelta giusta.", lead: "Esplora modelli, codici, misure e finiture. Apri una scheda per vederla in grande formato.", download: "Scarica il catalogo PDF", contact: "Richiedi la collezione",
     finishesTitle: "Finiture", finishesLead: "Dall’ottone spazzolato al nero e alla patina antica.", browserKicker: "MODELLI E SCHEDE TECNICHE", browserTitle: "Scegli un modello", searchLabel: "Cerca modello o codice", searchPlaceholder: "Prova WINSOR o CH010", result: "Visualizzate {visible} schede su {total}", open: "Apri scheda", empty: "Nessun modello trovato. Prova un nome o un codice CH.",
-    ctaKicker: "PER DESIGNER · PRODUTTORI · DISTRIBUTORI", ctaTitle: "Servono campioni, un preventivo o aiuto nella scelta?", ctaButton: "Parliamo del progetto", askProduct: "Richiedi questo modello", rights: "Tutti i diritti riservati.", backTop: "Torna su", closeLabel: "Chiudi", prevLabel: "Modello precedente", nextLabel: "Modello successivo"
+    ctaKicker: "PER DESIGNER · PRODUTTORI · DISTRIBUTORI", ctaTitle: "Servono campioni, un preventivo o aiuto nella scelta?", ctaButton: "Parliamo del progetto", whereToBuy: "Dove acquistare", askProduct: "Richiedi questo modello", rights: "Tutti i diritti riservati.", backTop: "Torna su", closeLabel: "Chiudi", prevLabel: "Modello precedente", nextLabel: "Modello successivo"
   }
 };
 
@@ -90,6 +90,14 @@ const dialogTitle = document.querySelector("[data-dialog-title]");
 const dialogCode = document.querySelector("[data-dialog-code]");
 const dialogPosition = document.querySelector("[data-dialog-position]");
 const dialogContact = document.querySelector("[data-dialog-contact]");
+const dialogActions = document.createElement("div");
+dialogActions.className = "dialog-actions";
+const distributorLink = document.createElement("a");
+distributorLink.className = "button button-primary";
+distributorLink.dataset.catalogI18n = "whereToBuy";
+dialogContact.classList.replace("button-primary", "button-ghost");
+dialogContact.before(dialogActions);
+dialogActions.append(distributorLink, dialogContact);
 const menuButton = document.querySelector("[data-menu]");
 const nav = document.querySelector("[data-nav]");
 const header = document.querySelector("[data-header]");
@@ -161,6 +169,7 @@ function applyLanguage(lang, updateUrl = false) {
   document.querySelector("[data-dialog-close]").setAttribute("aria-label", copy.closeLabel);
   document.querySelector("[data-dialog-prev]").setAttribute("aria-label", copy.prevLabel);
   document.querySelector("[data-dialog-next]").setAttribute("aria-label", copy.nextLabel);
+  distributorLink.href = `/partnerzy?lang=${currentLanguage}#dystrybutorzy`;
   setHomeLinks(currentLanguage);
   localStorage.setItem("niedzwieccy-language", currentLanguage);
   if (updateUrl) {
