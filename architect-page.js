@@ -10,7 +10,7 @@ const architectCopy = {
     partnerTitle:"Strefa partnera",partnerBody:"Szczegóły programu są dostępne po weryfikacji i zalogowaniu.",
     networkKicker:"SIEĆ PARTNERÓW",networkTitle:"Twój projekt. Sprawdzony dystrybutor.",
     networkBody:"Współpracujemy z siecią dystrybutorów. Warunki i narzędzia programu poznasz po zalogowaniu do strefy architekta.",
-    meta:"Niedźwieccy dla Architektów — poznaj markę i dołącz do strefy współpracy dla pracowni projektowych."
+    meta:"Poznaj uchwyty meblowe z litego mosiądzu marki Niedźwieccy. Zobacz kolekcję i dołącz do programu współpracy dla pracowni projektowania wnętrz."
   },
   en: {
     kicker:"NIEDŹWIECCY FOR ARCHITECTS",title:"The detail that completes a project.",
@@ -85,7 +85,7 @@ function applyArchitectCopy(){
     const value=copy[node.dataset.architectCopy];
     if(value)node.textContent=value;
   });
-  document.title=copy.kicker+' — Niedźwieccy';
+  document.title = copy === architectCopy.pl ? 'Uchwyty meblowe z litego mosiądzu dla architektów | Niedźwieccy' : copy.kicker + ' — Niedźwieccy';
   document.querySelector('meta[name="description"]').content=copy.meta;
   document.querySelector('meta[property="og:title"]').content=document.title;
   document.querySelector('meta[property="og:description"]').content=copy.meta;
