@@ -1,4 +1,5 @@
 [build]
+  command = "node .hotel-build/assemble.cjs"
   publish = "."
 
 [[headers]]

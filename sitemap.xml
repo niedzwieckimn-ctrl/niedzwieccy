@@ -130,4 +130,10 @@
     <loc>https://niedzwieccy.com/uchwyty-galki-adela</loc>
     <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-31.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://niedzwieccy.com/dla-hoteli</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/hotels/pokoj.jpg</image:loc></image:image>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>

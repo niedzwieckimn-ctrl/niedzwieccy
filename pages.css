@@ -146,3 +146,6 @@ footer p { font-size: .75rem; }
   .catalog-hero h1 { font-size: clamp(2.7rem, 10vw, 4rem); }
   .finish-panel { padding-block: 2rem; }
 }
+
+@media(min-width:1081px) and (max-width:1450px){.site-header{gap:1.2rem;padding-inline:2vw}.site-nav{gap:1.3vw}.site-nav a{letter-spacing:.065em;font-size:clamp(.65rem,.86vw,.74rem);white-space:nowrap}}
+@media(max-width:1080px){.site-nav.open{overflow:auto;gap:clamp(.38rem,2.1vh,1.3rem);padding:5rem 1rem 2rem;align-content:safe center}.site-nav a{line-height:1.24;font-size:clamp(1.25rem,4vh,2.5rem)}}
