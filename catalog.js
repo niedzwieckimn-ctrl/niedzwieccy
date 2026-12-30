@@ -311,6 +311,7 @@ function openProduct(id) {
   const productIndex = products.findIndex((product) => product.id === id);
   if (productIndex < 0) return;
   if (id !== landingId) leaveModelPage();
+  if (window.openCollectionSheet?.(id)) return;
   activeProductIndex = productIndex;
   const product = products[productIndex];
   dialogImage.src = catalogImage(product);
@@ -371,4 +372,8 @@ applyLanguage(preferredLanguage());
 header.classList.toggle("scrolled", window.scrollY > 96);
 
 const initialProduct = landingId || window.location.hash.slice(1);
-if (products.some((product) => product.id === initialProduct)) openProduct(initialProduct);
+if (products.some((product) => product.id === initialProduct)) {
+  window.addEventListener("DOMContentLoaded", () => {
+    if (!window.openCollectionSheet) openProduct(initialProduct);
+  }, {once:true});
+}

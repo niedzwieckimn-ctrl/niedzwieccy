@@ -33,3 +33,36 @@ body:has(#ugDialog[open]){overflow:hidden}
 @media(max-width:760px){#ugPhotos{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem .8rem}#ugPhotos small{font-size:.7rem}#ugPhotos h3{font-size:1.28rem}.ug-body{display:block}#ugZoom img{height:36dvh}.ug-copy{padding:1.4rem}#ugTitle{margin-bottom:1rem;font-size:2rem}#ugThumbs img{width:54px;height:56px}.ug-bar{gap:1rem}#ugModes button{padding:.5rem .65rem;font-size:.87rem}.ug-bar{align-items:start}}
 
 #ugHotel+.ug .hw-k{margin:0;line-height:1.55}.ug-copy{min-width:0}#ugDialog a.button{display:inline-flex}#ugTech{margin-bottom:.75rem}
+
+#ugDialog .ug-copy{padding:3rem clamp(1.2rem,3vw,2.4rem) 2rem}
+#ugDialog #ugTitle{margin:.45rem 0 1.2rem}
+#ugDialog #ugCode{margin:0}
+#ugFinishes{gap:.4rem}
+.ug-caption,.ug-current{width:100%;font-size:.92rem;color:#61574b}
+.ug-caption{font-weight:600;margin-bottom:.1rem}
+#ugFinishes button{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .65rem;font-size:.88rem}
+#ugFinishes i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}
+#ugFinishes button[aria-pressed=true]{box-shadow:inset 0 0 0 1px #806035}
+#ugSpacing{margin:.9rem 0}
+#ugSpacing label{display:grid;gap:.3rem}
+#ugSpacing select{width:100%;font:inherit;min-height:44px;background:white;border:1px solid #cfc6ba;color:#342f29;padding:.45rem}
+#ugThumbs:empty{display:none}
+#ugThumbs img{width:52px;height:58px}
+#ugTech{background:none;border:0;text-underline-offset:.25rem;padding:0;margin:0;text-align:left}
+.ug-tools{display:flex;align-items:center;justify-content:space-between;gap:.4rem;margin-top:.85rem}
+.ug-tools button{padding:.45rem .8rem}
+.ug-tools span{display:flex;gap:.4rem}
+#ugZoom{min-width:0}
+#ugZoom img{max-height:82dvh}
+#ugDialog .ug-copy{overflow-wrap:anywhere}
+@media(max-width:760px){
+ #ugDialog .ug-copy{padding:1rem}
+ #ugZoom img{height:30dvh}
+ #ugDialog #ugTitle{margin-bottom:.65rem}
+ #ugThumbs{margin:.6rem 0}
+ #ugThumbs img{height:42px;width:42px}
+ #ugFinishes button{padding:.4rem .5rem}
+ .ug-tools{margin-top:.55rem}
+}
+
+#ugGroup:not(:empty){display:flex;flex-wrap:wrap;gap:.3rem;margin-bottom:.75rem}#ugGroup button{padding:.4rem;font-size:.85rem}

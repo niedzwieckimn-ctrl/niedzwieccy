@@ -57,7 +57,8 @@
       }
     }
     </script>
-  </head>
+  <link rel="stylesheet" href="/uchwyty-meblowe.css?v=2">
+</head>
   <body class="inner-page catalog-page" data-page="catalog" data-model="lacock-mlotek">
     <a class="skip-link" href="#catalog-main" data-catalog-i18n="skip">Przejdź do katalogu</a>
 
@@ -133,7 +134,18 @@
           </label>
         </div>
 
-        <div class="catalog-status" aria-live="polite" data-catalog-status></div>
+        <section class="ug" id="ug" aria-label="Kolekcje">
+<div class="ug-bar"><div id="ugModes"><button data-u="2" aria-pressed="true">Zdjęcia</button><button data-u="3" aria-pressed="false">Karty techniczne</button></div><a id="ugOther" href="/uchwyty-meblowe" data-u="11"></a></div>
+<div id="ugPhotos"></div>
+<dialog id="ugDialog" aria-labelledby="ugTitle">
+<form method="dialog"><button id="ugClose">×</button></form>
+<div class="ug-body"><a id="ugZoom" target="_blank" rel="noopener"><img alt=""></a>
+<div class="ug-copy"><p id="ugCode"></p><h2 id="ugTitle"></h2>
+<div id="ugFinishes" role="group"></div><div id="ugThumbs"></div>
+<p id="ugSpacing"></p>
+<a class="button button-primary" id="ugAsk" data-u="7"></a><div class="ug-tools"><button type="button" id="ugTech" data-u="4"></button><span><button type="button" id="ugPrev">←</button><button type="button" id="ugNext">→</button></span></div></div></div>
+</dialog></section>
+<div class="catalog-status" aria-live="polite" data-catalog-status></div>
         <div class="catalog-grid" data-catalog-grid></div>
         <p class="catalog-empty" data-catalog-empty hidden data-catalog-i18n="empty">Brak pasujących kart. Wpisz nazwę, kod CH, typ, fakturę lub rozstaw otworów, np. 128 mm.</p>
         <noscript>Do działania wyszukiwarki i dużego podglądu potrzebna jest obsługa JavaScript.</noscript>
@@ -169,6 +181,6 @@
     </footer>
 
     <script src="navigation.js?v=3"></script>
-    <script src="catalog.js?v=8"></script>
-  </body>
+    <script src="catalog.js?v=10"></script>
+  <script src="/uchwyty-meblowe.js?v=2"></script></body>
 </html>
