@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://niedzwieccy.com/</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/hero-noah-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/collection-winsor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/collection-frink.jpg</image:loc></image:image>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -25,80 +28,106 @@
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-winsor-ch010</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-05.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-noah-diamond-ch035</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-06.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-avery-ch034</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-07.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-sam-ch036</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-09.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-gustav-ch078</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-10.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyty-lacock-mlotek</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-11.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-cerne-ch011</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-12.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-david-ch087</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-13.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-duncan-ch050</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-14.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-dover-ch016</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-15.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-eric-ch037</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-16.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-hugo-ch080</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-17.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-vincent-ch099</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-18.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-carl-ch042</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-19.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-lukas-ch081</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-20.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-andre-ch101</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-21.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-victor-ch102</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-22.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-ryan-ch031</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-23.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-luke-ch033</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-24.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-aosta-ch052</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-25.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/galki-elle-ch057-ch058</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-26.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/galka-leo-ch032</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-27.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-krawedziowy-brink-ch100</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-28.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyty-frink-lynd-semicircle</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-29.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyt-tom-ch030</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-30.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://niedzwieccy.com/uchwyty-galki-adela</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/catalog/catalog-31.webp</image:loc></image:image>
   </url>
 </urlset>

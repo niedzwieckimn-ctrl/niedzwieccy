@@ -111,6 +111,7 @@ function leaveModelPage() {
   history.replaceState({}, "", url);
   document.querySelector('link[rel="canonical"]').href = "https://niedzwieccy.com/katalog";
   document.querySelector("[data-model-image]")?.remove();
+  document.querySelectorAll("[data-sheet-seo]").forEach(node => node.remove());
   updateMetadata(catalogTranslations[currentLanguage]);
 }
 
