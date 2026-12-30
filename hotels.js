@@ -134,7 +134,7 @@ const copy={
  ]
 };
 for(const [lang,name] of Object.entries({pl:'Klamki',en:'Door handles',de:'Türdrücker',fr:'Poignées de porte',it:'Maniglie per porte',es:'Manillas de puerta'}))copy[lang][8]=name;
-for(const [lang,pair] of Object.entries({"pl":["Akcesoria drzwiowe","Stopery, zawiasy, zamki i pochwyty"],"en":["Door accessories","Stops, hinges, locks and pulls"],"de":["Türzubehör","Türstopper, Scharniere, Schlösser und Griffe"],"es":["Accesorios para puertas","Topes, bisagras, cerraduras y tiradores"],"fr":["Accessoires de porte","Butées, charnières, serrures et poignées"],"it":["Accessori per porte","Fermaporta, cerniere, serrature e maniglioni"]})) [copy[lang][20],copy[lang][21]]=pair;
+for(const [lang,pair] of Object.entries({"pl":["Akcesoria drzwiowe","Stopery, zawiasy, zamki i gałki","Pochwyty"],"en":["Door accessories","Stops, hinges, locks and knobs","Pull handles"],"de":["Türzubehör","Türstopper, Scharniere, Schlösser und Knäufe","Stoßgriffe"],"es":["Accesorios para puertas","Topes, bisagras, cerraduras y pomos","Tiradores"],"fr":["Accessoires de porte","Butées, charnières, serrures et boutons","Poignées de tirage"],"it":["Accessori per porte","Fermaporta, cerniere, serrature e pomoli","Maniglioni"]})) [copy[lang][20],copy[lang][21],copy[lang][22]]=pair;
 const use=()=>{
  const lang=document.documentElement.lang;
  const a=copy[lang]||copy.pl;

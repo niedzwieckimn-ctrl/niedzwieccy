@@ -34,6 +34,6 @@ html[lang=de] .hotel-intro h1{font-size:clamp(2rem,4.85vw,6rem);max-width:none}
 @media(max-width:480px){.hotel-list{grid-template-columns:1fr}.hotel-item img{aspect-ratio:1.26;object-position:50% 53%}.hotel-item h2{font-size:1.65rem}.hotel-item h2 span+span{display:inline}}
 @media(max-width:740px){.hotels-page .masthead-logo{height:7.5rem;width:12rem}.hotels-page .brand-masthead{height:7.5rem}.hotel-actions .ask{font-size:.875rem}}
 
-@media(min-width:1001px){.hotel-list{grid-template-columns:repeat(5,minmax(0,1fr))}.hotel-item h2{font-size:clamp(1.2rem,1.58vw,2.2rem);hyphens:auto}.hotel-item h2 span:first-child{overflow-wrap:anywhere}}
-@media(min-width:481px) and (max-width:1000px){.hotel-list .hotel-item:last-child{grid-column:1/-1}.hotel-list .hotel-item:last-child img{aspect-ratio:2.1}}
+@media(min-width:1001px){.hotel-list{grid-template-columns:repeat(3,minmax(0,1fr))}.hotel-item h2{font-size:clamp(1.2rem,1.58vw,2.2rem);hyphens:auto}.hotel-item h2 span:first-child{overflow-wrap:anywhere}}
+@media(min-width:1001px){.hotel-item img{aspect-ratio:1.04}.hotel-item:is(#pochwyty,#okucia) img{object-position:center 50%}}
 .hotel-item[id]{scroll-margin-top:100px}
