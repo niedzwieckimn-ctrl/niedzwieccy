@@ -97,10 +97,39 @@ let currentLanguage = "pl";
 let visibleProducts = products;
 let activeProductIndex = -1;
 
+const landingId = document.body.dataset.model;
+const landingTitle = document.title;
+const landingDescription = document.querySelector('meta[name="description"]').content;
+const landingAlt = dialogImage.alt;
+
+function leaveModelPage() {
+  if (!document.body.dataset.model) return;
+  delete document.body.dataset.model;
+  const url = new URL(window.location.href);
+  url.pathname = "/katalog";
+  url.hash = "";
+  history.replaceState({}, "", url);
+  document.querySelector('link[rel="canonical"]').href = "https://niedzwieccy.com/katalog";
+  document.querySelector("[data-model-image]")?.remove();
+  updateMetadata(catalogTranslations[currentLanguage]);
+}
+
+function updateMetadata(copy) {
+  const model = document.body.dataset.model;
+  const title = !model ? copy.metaTitle : currentLanguage === "pl" ? landingTitle
+    : dialogTitle.textContent + " " + dialogCode.textContent + " | " + copy.metaTitle;
+  const description = model && currentLanguage === "pl" ? landingDescription : copy.metaDescription;
+  document.title = title;
+  document.querySelector('meta[name="description"]').content = description;
+  document.querySelector('meta[property="og:title"]').content = title;
+  document.querySelector('meta[property="og:description"]').content = description;
+}
+
 function preferredLanguage() {
   const query = new URLSearchParams(window.location.search).get("lang");
   const saved = localStorage.getItem("niedzwieccy-language");
   const browser = navigator.language.slice(0, 2).toLowerCase();
+  if (landingId && !query) return "pl";
   return [query, saved, browser, "pl"].find((code) => supportedLanguages.includes(code));
 }
 
@@ -120,10 +149,7 @@ function applyLanguage(lang, updateUrl = false) {
   currentLanguage = supportedLanguages.includes(lang) ? lang : "pl";
   const copy = catalogTranslations[currentLanguage];
   document.documentElement.lang = currentLanguage;
-  document.title = copy.metaTitle;
-  document.querySelector('meta[name="description"]').content = copy.metaDescription;
-  document.querySelector('meta[property="og:title"]').content = copy.metaTitle;
-  document.querySelector('meta[property="og:description"]').content = copy.metaDescription;
+  updateMetadata(copy);
   document.querySelectorAll("[data-catalog-i18n]").forEach((element) => {
     const value = copy[element.dataset.catalogI18n];
     if (value) element.textContent = value;
@@ -192,15 +218,16 @@ function renderProducts(query = "") {
 function openProduct(id) {
   const productIndex = products.findIndex((product) => product.id === id);
   if (productIndex < 0) return;
+  if (id !== landingId) leaveModelPage();
   activeProductIndex = productIndex;
   const product = products[productIndex];
   dialogImage.src = catalogImage(product);
-  dialogImage.alt = `${product.name} ${product.code}`;
+  dialogImage.alt = document.body.dataset.model && currentLanguage === "pl" ? landingAlt : `${product.name} ${product.code}`;
   dialogTitle.textContent = product.name;
   dialogCode.textContent = product.code;
   dialogPosition.textContent = `${String(productIndex + 1).padStart(2, "0")} / ${String(products.length).padStart(2, "0")}`;
   dialogContact.href = `mailto:biuro@niedzwieccy.com?subject=${encodeURIComponent(`Zapytanie o model ${product.name} ${product.code}`)}`;
-  history.replaceState({}, "", `#${product.id}`);
+  if (!document.body.dataset.model) history.replaceState({}, "", `#${product.id}`);
   if (!dialog.open) dialog.showModal();
 }
 
@@ -211,6 +238,7 @@ function changeProduct(step) {
 }
 
 function clearProductHash() {
+  leaveModelPage();
   const url = new URL(window.location.href);
   url.hash = "";
   history.replaceState({}, "", url);
@@ -250,5 +278,5 @@ document.querySelector("[data-year]").textContent = new Date().getFullYear();
 applyLanguage(preferredLanguage());
 header.classList.toggle("scrolled", window.scrollY > 96);
 
-const initialProduct = window.location.hash.slice(1);
+const initialProduct = landingId || window.location.hash.slice(1);
 if (products.some((product) => product.id === initialProduct)) openProduct(initialProduct);
