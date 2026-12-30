@@ -1,0 +1,23 @@
+#hwGrid,.wc-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7vw}
+#hwGrid figure{aspect-ratio:1.45}
+#hwGrid figure img{transform:scale(1.75)}
+#hwGrid a:hover figure img{transform:scale(1.82)}
+.wc-details{margin-top:3rem}
+.wc-details img{width:100%;display:block}
+#wcZoom{display:block;cursor:zoom-in;overflow:hidden;height:clamp(350px,62dvh,690px);align-self:center}
+#wcPhoto{width:100%;height:100%;object-fit:contain;padding:2rem}
+#wcZoom.pair img{padding:0;object-fit:contain;background:#f5f5f5;transform:scale(2.45)}
+#wcChoices{display:flex;flex-wrap:wrap;gap:.45rem;margin:2rem 0 1rem}
+#wcChoices button{font:inherit;font-size:.95rem;background:white;color:inherit;border:1px solid #c9c1b6;padding:.65rem .85rem;min-height:44px;cursor:pointer}
+#wcChoices button[aria-pressed=true]{background:#635039;color:white;border-color:#635039}
+#hwContent .hw-info{align-self:center}
+@media(max-width:760px){
+.hardware h1{font-size:clamp(1.95rem,8vw,3rem)}
+#hwGrid{gap:.8rem}#hwGrid figure{aspect-ratio:.77}
+#hwGrid figure img{transform:scale(2.1)}
+#hwGrid a:hover figure img{transform:scale(2.15)}
+#wcZoom{height:36dvh}
+#wcZoom.pair img{transform:scale(1.7);object-fit:contain;background:#f5f5f5}
+#wcChoices{margin:1rem 0 .4rem}
+.wc-details{margin-top:1.6rem;gap:.8rem}
+}

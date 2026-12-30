@@ -22,6 +22,7 @@ let active='',finish='',symbol='2';
 function render(){
  const lang=document.documentElement.lang,t=(labels[lang]||labels.pl).split('|');
  const model=numberSeries.find(m=>m.name===location.hash.slice(1));
+ const wcLink=$('wcLink');if(wcLink)wcLink.textContent={"pl":"Piktogramy WC","en":"Restroom signs","de":"WC-Piktogramme","es":"Pictogramas para aseos","fr":"Pictogrammes WC","it":"Pittogrammi per i servizi"}[lang]||'Piktogramy WC';
  $('hwLabel').textContent=t[0];$('hwTitle').textContent=t[1];$('hwNav').setAttribute('aria-label',t[6]);
  $('hwBack').textContent=SiteNavigation.copy[lang].hotels;
  $('hwAsk').textContent=t[4];$('hwClose').setAttribute('aria-label',t[5]);
