@@ -207,7 +207,8 @@
       }
     }
     </script>
-  </head>
+  <link rel="stylesheet" href="/uchwyty-meblowe.css?v=1">
+</head>
   <body class="inner-page catalog-page" data-page="catalog">
     <a class="skip-link" href="#catalog-main" data-catalog-i18n="skip">Przejdź do katalogu</a>
 
@@ -283,6 +284,17 @@
           </label>
         </div>
 
+<section class="ug" id="ug" aria-label="Kolekcje">
+<div class="ug-bar"><div id="ugModes"><button data-u="2" aria-pressed="true">Zdjęcia</button><button data-u="3" aria-pressed="false">Karty techniczne</button></div><a id="ugOther" href="/uchwyty-meblowe" data-u="11"></a></div>
+<div id="ugPhotos"></div>
+<dialog id="ugDialog" aria-labelledby="ugTitle">
+<form method="dialog"><button id="ugClose">×</button></form>
+<div class="ug-body"><a id="ugZoom" target="_blank" rel="noopener"><img alt=""></a>
+<div class="ug-copy"><p id="ugCode"></p><h2 id="ugTitle"></h2>
+<div id="ugFinishes" role="group"></div><div id="ugThumbs"></div>
+<p id="ugSpacing"></p>
+<a class="button button-primary" id="ugAsk" data-u="7"></a><a id="ugTech" data-u="4"></a></div></div>
+</dialog></section>
         <div class="catalog-status" aria-live="polite" data-catalog-status></div>
         <div class="catalog-grid" data-catalog-grid>
           <article class="catalog-card"><a class="catalog-card-button" style="text-decoration:none" href="/uchwyt-winsor-ch010" aria-label="Otwórz kartę: Winsor CH010"><span class="catalog-card-sheet"><img src="assets/catalog/catalog-05.webp" alt="Winsor CH010 – mosiężne uchwyty z ryflowanymi końcami, gałki i wariant T. Rysunki wymiarowe." width="1241" height="1736" loading="lazy" decoding="async"></span><span class="catalog-card-meta"><h3>Winsor</h3><code>CH010</code></span><span class="catalog-card-action">Otwórz kartę ↗</span></a></article>
@@ -346,6 +358,7 @@
     </footer>
 
     <script src="navigation.js?v=3"></script>
-    <script src="catalog.js?v=8"></script>
+    <script src="catalog.js?v=9"></script>
+    <script src="/uchwyty-meblowe.js?v=1"></script>
   </body>
 </html>

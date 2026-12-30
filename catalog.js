@@ -153,7 +153,7 @@ function normalize(value) {
 
 // Separate entries for models sharing a sheet. Dimensions are hole centres (C), in mm.
 const catalogVariants = {
-  winsor: [["winsor ch010 ryflowany reling galka t", [96,128,168,192,224]]],
+  winsor: [["winsor ch010 ryflowany reling galka t", [96,128,160,192,224,320]]],
   noah: [["noah diamond ch035 diamentowy fakturowany galka t", [64,96,128,160,192,224,320,416]]],
   avery: [["avery ch034 reling kulisty", [96,128,160,192]]],
   sam: [["sam ch036 diamentowy fakturowany t", [96,128,160,192,224,256,320,416]]],
