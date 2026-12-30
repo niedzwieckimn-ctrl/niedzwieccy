@@ -50,32 +50,32 @@ const catalogTranslations = {
 };
 
 const products = [
-  { id: "winsor", slug: "uchwyt-winsor-ch010", name: "Winsor", code: "CH010", page: 5 },
-  { id: "noah", slug: "uchwyt-noah-diamond-ch035", name: "Noah Diamond", code: "CH035", page: 6 },
-  { id: "avery", slug: "uchwyt-avery-ch034", name: "Avery", code: "CH034", page: 7 },
-  { id: "sam", slug: "uchwyt-sam-ch036", name: "Sam", code: "CH036", page: 9 },
-  { id: "gustav", slug: "uchwyt-gustav-ch078", name: "Gustav", code: "CH078", page: 10 },
-  { id: "lacock-mlotek", slug: "uchwyty-lacock-mlotek", name: "Lacock Młotek", code: "CH013 · CH014 · CH018", page: 11, aliases: "hammer" },
-  { id: "cerne", slug: "uchwyt-cerne-ch011", name: "Cerne", code: "CH011", page: 12 },
-  { id: "david", slug: "uchwyt-david-ch087", name: "David", code: "CH087", page: 13 },
-  { id: "duncan", slug: "uchwyt-duncan-ch050", name: "Duncan", code: "CH050", page: 14 },
-  { id: "dover", slug: "uchwyt-dover-ch016", name: "Dover", code: "CH016", page: 15 },
-  { id: "eric", slug: "uchwyt-eric-ch037", name: "Eric", code: "CH037", page: 16 },
-  { id: "hugo", slug: "uchwyt-hugo-ch080", name: "Hugo", code: "CH080", page: 17 },
-  { id: "vincent", slug: "uchwyt-vincent-ch099", name: "Vincent", code: "CH099", page: 18 },
-  { id: "carl", slug: "uchwyt-carl-ch042", name: "Carl", code: "CH042", page: 19 },
-  { id: "lukas", slug: "uchwyt-lukas-ch081", name: "Lukas", code: "CH081", page: 20 },
-  { id: "andre", slug: "uchwyt-andre-ch101", name: "Andre", code: "CH101", page: 21 },
-  { id: "victor", slug: "uchwyt-victor-ch102", name: "Victor", code: "CH102", page: 22 },
-  { id: "ryan", slug: "uchwyt-ryan-ch031", name: "Ryan", code: "CH031", page: 23 },
-  { id: "luke", slug: "uchwyt-luke-ch033", name: "Luke", code: "CH033", page: 24 },
-  { id: "aosta", slug: "uchwyt-aosta-ch052", name: "Aosta", code: "CH052", page: 25 },
-  { id: "elle", slug: "galki-elle-ch057-ch058", name: "Elle", code: "CH057 · CH058", page: 26 },
-  { id: "leo", slug: "galka-leo-ch032", name: "Leo", code: "CH032", page: 27 },
-  { id: "brink", slug: "uchwyt-krawedziowy-brink-ch100", name: "Brink", code: "CH100", page: 28 },
-  { id: "frink-lynd-semicircle", slug: "uchwyty-frink-lynd-semicircle", name: "Frink · Lynd · Semicircle", code: "CH015 · CH018 · CH020/21/22", page: 29, aliases: "muszlowy cup shell" },
-  { id: "tom", slug: "uchwyt-tom-ch030", name: "Tom", code: "CH030", page: 30 },
-  { id: "adela", slug: "uchwyty-galki-adela", name: "Adela", code: "CH068–73", page: 31 }
+  { id: "winsor", slug: "uchwyt-winsor-ch010", name: "Winsor", code: "CH010", page: 5, detailPL: "mosiężne uchwyty z ryflowanymi końcami, gałki i wariant T" },
+  { id: "noah", slug: "uchwyt-noah-diamond-ch035", name: "Noah Diamond", code: "CH035", page: 6, detailPL: "długie uchwyty o diamentowej fakturze oraz gałka i uchwyt T" },
+  { id: "avery", slug: "uchwyt-avery-ch034", name: "Avery", code: "CH034", page: 7, detailPL: "mosiężne relingi z kulistymi zakończeniami w kilku długościach" },
+  { id: "sam", slug: "uchwyt-sam-ch036", name: "Sam", code: "CH036", page: 9, detailPL: "uchwyty z fakturowanym środkiem i gładkimi końcami w różnych wykończeniach" },
+  { id: "gustav", slug: "uchwyt-gustav-ch078", name: "Gustav", code: "CH078", page: 10, detailPL: "ryflowane relingi na rozszerzanych stopkach oraz uchwyt T" },
+  { id: "lacock-mlotek", slug: "uchwyty-lacock-mlotek", name: "Lacock Młotek", code: "CH013 · CH014 · CH018", page: 11, detailPL: "młotkowane uchwyty podłużne, okrągłe i półkoliste", aliases: "hammer" },
+  { id: "cerne", slug: "uchwyt-cerne-ch011", name: "Cerne", code: "CH011", page: 12, detailPL: "gładkie uchwyty na stożkowych nóżkach i uchwyty T w czerni i mosiądzu" },
+  { id: "david", slug: "uchwyt-david-ch087", name: "David", code: "CH087", page: 13, detailPL: "relingi z fakturowanymi końcami, uchwyty T i okrągłe gałki" },
+  { id: "duncan", slug: "uchwyt-duncan-ch050", name: "Duncan", code: "CH050", page: 14, detailPL: "okrągłe relingi na prostokątnych podporach w kilku wykończeniach" },
+  { id: "dover", slug: "uchwyt-dover-ch016", name: "Dover", code: "CH016", page: 15, detailPL: "fakturowane uchwyty z gładkimi pierścieniami przy mocowaniach" },
+  { id: "eric", slug: "uchwyt-eric-ch037", name: "Eric", code: "CH037", page: 16, detailPL: "gładkie uchwyty o zaokrąglonych narożach, widok z przodu i z boku" },
+  { id: "hugo", slug: "uchwyt-hugo-ch080", name: "Hugo", code: "CH080", page: 17, detailPL: "długie relingi na płaskich podporach i krótkie uchwyty T" },
+  { id: "vincent", slug: "uchwyt-vincent-ch099", name: "Vincent", code: "CH099", page: 18, detailPL: "podłużnie ryflowane relingi z gładkimi zakończeniami i uchwyty T" },
+  { id: "carl", slug: "uchwyt-carl-ch042", name: "Carl", code: "CH042", page: 19, detailPL: "mosiężne uchwyty z rozszerzanymi końcami w kilku długościach" },
+  { id: "lukas", slug: "uchwyt-lukas-ch081", name: "Lukas", code: "CH081", page: 20, detailPL: "uchwyty na ozdobnych stopkach ze schodkowymi zakończeniami" },
+  { id: "andre", slug: "uchwyt-andre-ch101", name: "Andre", code: "CH101", page: 21, detailPL: "ryflowane uchwyty z gładkimi końcami i pasujące okrągłe gałki" },
+  { id: "victor", slug: "uchwyt-victor-ch102", name: "Victor", code: "CH102", page: 22, detailPL: "mosiężne relingi z fakturowanymi końcami, gałki i uchwyty T" },
+  { id: "ryan", slug: "uchwyt-ryan-ch031", name: "Ryan", code: "CH031", page: 23, detailPL: "płaskie uchwyty o półokrągłych końcach oraz okrągłe gałki" },
+  { id: "luke", slug: "uchwyt-luke-ch033", name: "Luke", code: "CH033", page: 24, detailPL: "smukłe mosiężne profile w różnych długościach i ich przekroje" },
+  { id: "aosta", slug: "uchwyt-aosta-ch052", name: "Aosta", code: "CH052", page: 25, detailPL: "ryflowane relingi na płaskich podporach, gałki i uchwyty T" },
+  { id: "elle", slug: "galki-elle-ch057-ch058", name: "Elle", code: "CH057 · CH058", page: 26, detailPL: "okrągłe gałki meblowe z gładkim lub fakturowanym brzegiem" },
+  { id: "leo", slug: "galka-leo-ch032", name: "Leo", code: "CH032", page: 27, detailPL: "gałki z zaokrągloną główką i profilowaną nóżką w trzech rozmiarach" },
+  { id: "brink", slug: "uchwyt-krawedziowy-brink-ch100", name: "Brink", code: "CH100", page: 28, detailPL: "uchwyty krawędziowe w kilku wykończeniach i przekrój montażu na froncie" },
+  { id: "frink-lynd-semicircle", slug: "uchwyty-frink-lynd-semicircle", name: "Frink · Lynd · Semicircle", code: "CH015 · CH018 · CH020/21/22", page: 29, detailPL: "uchwyty podłużne, muszlowe i półkoliste do szuflad", aliases: "muszlowy cup shell" },
+  { id: "tom", slug: "uchwyt-tom-ch030", name: "Tom", code: "CH030", page: 30, detailPL: "łukowe uchwyty na okrągłych stopkach i mosiężne gałki" },
+  { id: "adela", slug: "uchwyty-galki-adela", name: "Adela", code: "CH068–73", page: 31, detailPL: "mosiężne uchwyty i gałki z kolorowymi wstawkami" }
 ];
 
 const supportedLanguages = Object.keys(catalogTranslations);
@@ -108,7 +108,7 @@ let activeProductIndex = -1;
 const landingId = document.body.dataset.model;
 const landingTitle = document.title;
 const landingDescription = document.querySelector('meta[name="description"]').content;
-const landingAlt = dialogImage.alt;
+
 
 function leaveModelPage() {
   if (!document.body.dataset.model) return;
@@ -149,6 +149,11 @@ function preferredLanguage() {
 
 function normalize(value) {
   return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
+function catalogImageAlt(product) {
+  const label = `${product.name} ${product.code}`;
+  return currentLanguage === "pl" ? `${label} – ${product.detailPL}. Rysunki wymiarowe.` : label;
 }
 
 function catalogImage(product) {
@@ -206,7 +211,9 @@ function makeCard(product) {
   sheet.className = "catalog-card-sheet";
   const image = document.createElement("img");
   image.src = catalogImage(product);
-  image.alt = `${product.name} ${product.code}`;
+  image.alt = catalogImageAlt(product);
+  image.width = 1241;
+  image.height = 1736;
   image.loading = "lazy";
   image.decoding = "async";
   sheet.append(image);
@@ -243,7 +250,7 @@ function openProduct(id) {
   activeProductIndex = productIndex;
   const product = products[productIndex];
   dialogImage.src = catalogImage(product);
-  dialogImage.alt = document.body.dataset.model && currentLanguage === "pl" ? landingAlt : `${product.name} ${product.code}`;
+  dialogImage.alt = catalogImageAlt(product);
   dialogTitle.textContent = product.name;
   dialogCode.textContent = product.code;
   dialogPosition.textContent = `${String(productIndex + 1).padStart(2, "0")} / ${String(products.length).padStart(2, "0")}`;
