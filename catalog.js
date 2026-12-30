@@ -1,7 +1,7 @@
 const catalogTranslations = {
   pl: {
-    metaTitle: "Katalog Niedźwieccy — uchwyty z litego mosiądzu",
-    metaDescription: "Interaktywny katalog uchwytów i gałek z litego mosiądzu Niedźwieccy.",
+    metaTitle: "Uchwyty z mosiądzu do mebli i gałki | Niedźwieccy",
+    metaDescription: "Porównaj uchwyty z mosiądzu do mebli i gałki. Sprawdź wymiary, rozstawy otworów i wykończenia na kartach technicznych. Zapytaj o wycenę wybranego modelu.",
     skip: "Przejdź do katalogu", menu: "Menu", language: "Język", navHome: "Strona główna", navCollection: "Kolekcja", navB2b: "Współpraca B2B", navContact: "Kontakt",
     kicker: "KATALOG ONLINE · 2026", title: "Pełna kolekcja. Jeden detal od właściwego wyboru.", lead: "Przeglądaj modele, kody, wymiary i warianty wykończeń. Kliknij kartę, aby zobaczyć ją w dużym formacie.", download: "Pobierz katalog PDF", contact: "Zapytaj o kolekcję",
     finishesTitle: "Wykończenia", finishesLead: "Od szczotkowanego mosiądzu po czerń i patynę.", browserKicker: "MODELE I KARTY TECHNICZNE", browserTitle: "Wybierz model", searchLabel: "Szukaj modelu lub kodu", searchPlaceholder: "Szukaj np. WINSOR lub CH010", result: "Wyświetlam {visible} z {total} kart", open: "Otwórz kartę", empty: "Nie znaleziono modelu. Spróbuj wpisać nazwę lub kod CH.",
@@ -50,32 +50,32 @@ const catalogTranslations = {
 };
 
 const products = [
-  { id: "winsor", name: "Winsor", code: "CH010", page: 5 },
-  { id: "noah", name: "Noah Diamond", code: "CH035", page: 6 },
-  { id: "avery", name: "Avery", code: "CH034", page: 7 },
-  { id: "sam", name: "Sam", code: "CH036", page: 9 },
-  { id: "gustav", name: "Gustav", code: "CH078", page: 10 },
-  { id: "lacock-mlotek", name: "Lacock Młotek", code: "CH013 · CH014 · CH018", page: 11, aliases: "hammer" },
-  { id: "cerne", name: "Cerne", code: "CH011", page: 12 },
-  { id: "david", name: "David", code: "CH087", page: 13 },
-  { id: "duncan", name: "Duncan", code: "CH050", page: 14 },
-  { id: "dover", name: "Dover", code: "CH016", page: 15 },
-  { id: "eric", name: "Eric", code: "CH037", page: 16 },
-  { id: "hugo", name: "Hugo", code: "CH080", page: 17 },
-  { id: "vincent", name: "Vincent", code: "CH099", page: 18 },
-  { id: "carl", name: "Carl", code: "CH042", page: 19 },
-  { id: "lukas", name: "Lukas", code: "CH081", page: 20 },
-  { id: "andre", name: "Andre", code: "CH101", page: 21 },
-  { id: "victor", name: "Victor", code: "CH102", page: 22 },
-  { id: "ryan", name: "Ryan", code: "CH031", page: 23 },
-  { id: "luke", name: "Luke", code: "CH033", page: 24 },
-  { id: "aosta", name: "Aosta", code: "CH052", page: 25 },
-  { id: "elle", name: "Elle", code: "CH057 · CH058", page: 26 },
-  { id: "leo", name: "Leo", code: "CH032", page: 27 },
-  { id: "brink", name: "Brink", code: "CH100", page: 28 },
-  { id: "frink-lynd-semicircle", name: "Frink · Lynd · Semicircle", code: "CH015 · CH018 · CH020/21/22", page: 29, aliases: "muszlowy cup shell" },
-  { id: "tom", name: "Tom", code: "CH030", page: 30 },
-  { id: "adela", name: "Adela", code: "CH068–73", page: 31 }
+  { id: "winsor", slug: "uchwyt-winsor-ch010", name: "Winsor", code: "CH010", page: 5 },
+  { id: "noah", slug: "uchwyt-noah-diamond-ch035", name: "Noah Diamond", code: "CH035", page: 6 },
+  { id: "avery", slug: "uchwyt-avery-ch034", name: "Avery", code: "CH034", page: 7 },
+  { id: "sam", slug: "uchwyt-sam-ch036", name: "Sam", code: "CH036", page: 9 },
+  { id: "gustav", slug: "uchwyt-gustav-ch078", name: "Gustav", code: "CH078", page: 10 },
+  { id: "lacock-mlotek", slug: "uchwyty-lacock-mlotek", name: "Lacock Młotek", code: "CH013 · CH014 · CH018", page: 11, aliases: "hammer" },
+  { id: "cerne", slug: "uchwyt-cerne-ch011", name: "Cerne", code: "CH011", page: 12 },
+  { id: "david", slug: "uchwyt-david-ch087", name: "David", code: "CH087", page: 13 },
+  { id: "duncan", slug: "uchwyt-duncan-ch050", name: "Duncan", code: "CH050", page: 14 },
+  { id: "dover", slug: "uchwyt-dover-ch016", name: "Dover", code: "CH016", page: 15 },
+  { id: "eric", slug: "uchwyt-eric-ch037", name: "Eric", code: "CH037", page: 16 },
+  { id: "hugo", slug: "uchwyt-hugo-ch080", name: "Hugo", code: "CH080", page: 17 },
+  { id: "vincent", slug: "uchwyt-vincent-ch099", name: "Vincent", code: "CH099", page: 18 },
+  { id: "carl", slug: "uchwyt-carl-ch042", name: "Carl", code: "CH042", page: 19 },
+  { id: "lukas", slug: "uchwyt-lukas-ch081", name: "Lukas", code: "CH081", page: 20 },
+  { id: "andre", slug: "uchwyt-andre-ch101", name: "Andre", code: "CH101", page: 21 },
+  { id: "victor", slug: "uchwyt-victor-ch102", name: "Victor", code: "CH102", page: 22 },
+  { id: "ryan", slug: "uchwyt-ryan-ch031", name: "Ryan", code: "CH031", page: 23 },
+  { id: "luke", slug: "uchwyt-luke-ch033", name: "Luke", code: "CH033", page: 24 },
+  { id: "aosta", slug: "uchwyt-aosta-ch052", name: "Aosta", code: "CH052", page: 25 },
+  { id: "elle", slug: "galki-elle-ch057-ch058", name: "Elle", code: "CH057 · CH058", page: 26 },
+  { id: "leo", slug: "galka-leo-ch032", name: "Leo", code: "CH032", page: 27 },
+  { id: "brink", slug: "uchwyt-krawedziowy-brink-ch100", name: "Brink", code: "CH100", page: 28 },
+  { id: "frink-lynd-semicircle", slug: "uchwyty-frink-lynd-semicircle", name: "Frink · Lynd · Semicircle", code: "CH015 · CH018 · CH020/21/22", page: 29, aliases: "muszlowy cup shell" },
+  { id: "tom", slug: "uchwyt-tom-ch030", name: "Tom", code: "CH030", page: 30 },
+  { id: "adela", slug: "uchwyty-galki-adela", name: "Adela", code: "CH068–73", page: 31 }
 ];
 
 const supportedLanguages = Object.keys(catalogTranslations);
@@ -175,11 +175,16 @@ function makeCard(product) {
   const article = document.createElement("article");
   article.className = "catalog-card";
 
-  const button = document.createElement("button");
+  const button = document.createElement("a");
   button.className = "catalog-card-button";
-  button.type = "button";
+  button.href = "/" + product.slug + (currentLanguage === "pl" ? "" : "?lang=" + currentLanguage);
+  button.style.textDecoration = "none";
   button.setAttribute("aria-label", `${copy.open}: ${product.name} ${product.code}`);
-  button.addEventListener("click", () => openProduct(product.id));
+  button.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    openProduct(product.id);
+  });
 
   const sheet = document.createElement("span");
   sheet.className = "catalog-card-sheet";
