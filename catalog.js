@@ -4,7 +4,7 @@ const catalogTranslations = {
     metaDescription: "Porównaj uchwyty z mosiądzu i gałki meblowe. Sprawdź wymiary, rozstawy i wykończenia. Sprzedaż wyłącznie przez dystrybutorów. Zobacz, gdzie kupić.",
     skip: "Przejdź do katalogu", menu: "Menu", language: "Język", navHome: "Strona główna", navCollection: "Kolekcja", navB2b: "Współpraca B2B", navContact: "Kontakt",
     kicker: "KATALOG ONLINE · 2026", title: "Uchwyty z mosiądzu i gałki meblowe", lead: "Porównaj uchwyty podłużne, krawędziowe i muszlowe oraz gałki z litego mosiądzu. Sprawdź wymiary, rozstaw otworów i wykończenia. Sprzedaż prowadzimy wyłącznie przez sieć dystrybutorów.", download: "Pobierz katalog PDF", contact: "Zapytaj o kolekcję",
-    finishesTitle: "Wykończenia", finishesLead: "Od szczotkowanego mosiądzu po czerń i patynę.", browserKicker: "MODELE I KARTY TECHNICZNE", browserTitle: "Wybierz model", searchLabel: "Szukaj modelu lub kodu", searchPlaceholder: "Szukaj np. WINSOR lub CH010", result: "Wyświetlam {visible} z {total} kart", open: "Otwórz kartę", empty: "Nie znaleziono modelu. Spróbuj wpisać nazwę lub kod CH.",
+    finishesTitle: "Wykończenia", finishesLead: "Od szczotkowanego mosiądzu po czerń i patynę.", browserKicker: "MODELE I KARTY TECHNICZNE", browserTitle: "Wybierz model", searchLabel: "Szukaj według modelu, kodu, rozstawu otworów, typu lub faktury", searchPlaceholder: "Np. 128 mm, ryflowany, gałka, CH010", result: "Wyświetlam {visible} z {total} kart", open: "Otwórz kartę", empty: "Brak pasujących kart. Wpisz nazwę, kod CH, typ, fakturę lub rozstaw otworów, np. 128 mm.",
     ctaKicker: "DLA PROJEKTANTÓW · PRODUCENTÓW · DYSTRYBUTORÓW", ctaTitle: "Potrzebujesz próbek, wyceny lub wsparcia w wyborze?", ctaButton: "Porozmawiajmy o projekcie", whereToBuy: "Gdzie kupić?", askProduct: "Zapytaj o ten model", rights: "Wszelkie prawa zastrzeżone.", backTop: "Na górę", closeLabel: "Zamknij", prevLabel: "Poprzedni model", nextLabel: "Następny model"
   },
   de: {
@@ -12,7 +12,7 @@ const catalogTranslations = {
     metaDescription: "Interaktiver Katalog mit Griffen und Knöpfen aus massivem Messing von Niedźwieccy.",
     skip: "Zum Katalog", menu: "Menü", language: "Sprache", navHome: "Startseite", navCollection: "Kollektion", navB2b: "B2B-Partnerschaft", navContact: "Kontakt",
     kicker: "ONLINE-KATALOG · 2026", title: "Die ganze Kollektion. Nur ein Detail von der richtigen Wahl entfernt.", lead: "Entdecken Sie Modelle, Artikelnummern, Maße und Oberflächen. Öffnen Sie eine Karte für die große Ansicht.", download: "PDF-Katalog laden", contact: "Kollektion anfragen",
-    finishesTitle: "Oberflächen", finishesLead: "Von gebürstetem Messing bis Schwarz und Antikfinish.", browserKicker: "MODELLE UND TECHNISCHE DATEN", browserTitle: "Modell auswählen", searchLabel: "Modell oder Code suchen", searchPlaceholder: "Z. B. WINSOR oder CH010", result: "{visible} von {total} Karten", open: "Karte öffnen", empty: "Kein Modell gefunden. Suchen Sie nach Name oder CH-Code.",
+    finishesTitle: "Oberflächen", finishesLead: "Von gebürstetem Messing bis Schwarz und Antikfinish.", browserKicker: "MODELLE UND TECHNISCHE DATEN", browserTitle: "Modell auswählen", searchLabel: "Modell oder Code suchen", searchPlaceholder: "WINSOR, CH010, 128 mm", result: "{visible} von {total} Karten", open: "Karte öffnen", empty: "Kein Modell gefunden. Suchen Sie nach Name oder CH-Code.",
     ctaKicker: "FÜR PLANER · HERSTELLER · VERTRIEBSPARTNER", ctaTitle: "Benötigen Sie Muster, ein Angebot oder Hilfe bei der Auswahl?", ctaButton: "Projekt besprechen", whereToBuy: "Wo kaufen?", askProduct: "Dieses Modell anfragen", rights: "Alle Rechte vorbehalten.", backTop: "Nach oben", closeLabel: "Schließen", prevLabel: "Vorheriges Modell", nextLabel: "Nächstes Modell"
   },
   en: {
@@ -20,7 +20,7 @@ const catalogTranslations = {
     metaDescription: "Interactive catalogue of solid brass handles and knobs by Niedźwieccy.",
     skip: "Skip to catalogue", menu: "Menu", language: "Language", navHome: "Home", navCollection: "Collection", navB2b: "B2B partnership", navContact: "Contact",
     kicker: "ONLINE CATALOGUE · 2026", title: "The full collection. One detail away from the right choice.", lead: "Browse models, product codes, dimensions and finishes. Open any card for a large-format view.", download: "Download PDF catalogue", contact: "Ask about the collection",
-    finishesTitle: "Finishes", finishesLead: "From brushed brass to black and antique patina.", browserKicker: "MODELS AND TECHNICAL SHEETS", browserTitle: "Choose a model", searchLabel: "Search by model or code", searchPlaceholder: "Try WINSOR or CH010", result: "Showing {visible} of {total} cards", open: "Open sheet", empty: "No model found. Try a name or CH code.",
+    finishesTitle: "Finishes", finishesLead: "From brushed brass to black and antique patina.", browserKicker: "MODELS AND TECHNICAL SHEETS", browserTitle: "Choose a model", searchLabel: "Search by model or code", searchPlaceholder: "WINSOR, CH010, 128 mm", result: "Showing {visible} of {total} cards", open: "Open sheet", empty: "No model found. Try a name or CH code.",
     ctaKicker: "FOR DESIGNERS · MAKERS · DISTRIBUTORS", ctaTitle: "Need samples, a quote or help choosing?", ctaButton: "Let’s discuss your project", whereToBuy: "Where to buy", askProduct: "Ask about this model", rights: "All rights reserved.", backTop: "Back to top", closeLabel: "Close", prevLabel: "Previous model", nextLabel: "Next model"
   },
   es: {
@@ -28,7 +28,7 @@ const catalogTranslations = {
     metaDescription: "Catálogo interactivo de tiradores y pomos de latón macizo Niedźwieccy.",
     skip: "Ir al catálogo", menu: "Menú", language: "Idioma", navHome: "Inicio", navCollection: "Colección", navB2b: "Colaboración B2B", navContact: "Contacto",
     kicker: "CATÁLOGO ONLINE · 2026", title: "Toda la colección. A un detalle de la elección correcta.", lead: "Explora modelos, códigos, medidas y acabados. Abre cualquier ficha para verla en gran formato.", download: "Descargar catálogo PDF", contact: "Consultar la colección",
-    finishesTitle: "Acabados", finishesLead: "Del latón cepillado al negro y la pátina antigua.", browserKicker: "MODELOS Y FICHAS TÉCNICAS", browserTitle: "Elige un modelo", searchLabel: "Buscar modelo o código", searchPlaceholder: "Prueba WINSOR o CH010", result: "Mostrando {visible} de {total} fichas", open: "Abrir ficha", empty: "No se encontró ningún modelo. Prueba un nombre o código CH.",
+    finishesTitle: "Acabados", finishesLead: "Del latón cepillado al negro y la pátina antigua.", browserKicker: "MODELOS Y FICHAS TÉCNICAS", browserTitle: "Elige un modelo", searchLabel: "Buscar modelo o código", searchPlaceholder: "WINSOR, CH010, 128 mm", result: "Mostrando {visible} de {total} fichas", open: "Abrir ficha", empty: "No se encontró ningún modelo. Prueba un nombre o código CH.",
     ctaKicker: "PARA DISEÑADORES · FABRICANTES · DISTRIBUIDORES", ctaTitle: "¿Necesitas muestras, presupuesto o ayuda para elegir?", ctaButton: "Hablemos del proyecto", whereToBuy: "Dónde comprar", askProduct: "Consultar este modelo", rights: "Todos los derechos reservados.", backTop: "Volver arriba", closeLabel: "Cerrar", prevLabel: "Modelo anterior", nextLabel: "Modelo siguiente"
   },
   fr: {
@@ -36,7 +36,7 @@ const catalogTranslations = {
     metaDescription: "Catalogue interactif des poignées et boutons en laiton massif Niedźwieccy.",
     skip: "Aller au catalogue", menu: "Menu", language: "Langue", navHome: "Accueil", navCollection: "Collection", navB2b: "Partenariat B2B", navContact: "Contact",
     kicker: "CATALOGUE EN LIGNE · 2026", title: "Toute la collection. Un détail vous sépare du bon choix.", lead: "Parcourez les modèles, références, dimensions et finitions. Ouvrez une fiche pour l’afficher en grand format.", download: "Télécharger le catalogue PDF", contact: "Demander la collection",
-    finishesTitle: "Finitions", finishesLead: "Du laiton brossé au noir et à la patine antique.", browserKicker: "MODÈLES ET FICHES TECHNIQUES", browserTitle: "Choisir un modèle", searchLabel: "Rechercher un modèle ou une référence", searchPlaceholder: "Essayez WINSOR ou CH010", result: "{visible} fiches sur {total}", open: "Ouvrir la fiche", empty: "Aucun modèle trouvé. Essayez un nom ou un code CH.",
+    finishesTitle: "Finitions", finishesLead: "Du laiton brossé au noir et à la patine antique.", browserKicker: "MODÈLES ET FICHES TECHNIQUES", browserTitle: "Choisir un modèle", searchLabel: "Rechercher un modèle ou une référence", searchPlaceholder: "WINSOR, CH010, 128 mm", result: "{visible} fiches sur {total}", open: "Ouvrir la fiche", empty: "Aucun modèle trouvé. Essayez un nom ou un code CH.",
     ctaKicker: "POUR DESIGNERS · FABRICANTS · DISTRIBUTEURS", ctaTitle: "Besoin d’échantillons, d’un devis ou d’aide pour choisir ?", ctaButton: "Parlons de votre projet", whereToBuy: "Où acheter ?", askProduct: "Demander ce modèle", rights: "Tous droits réservés.", backTop: "Haut de page", closeLabel: "Fermer", prevLabel: "Modèle précédent", nextLabel: "Modèle suivant"
   },
   it: {
@@ -44,7 +44,7 @@ const catalogTranslations = {
     metaDescription: "Catalogo interattivo di maniglie e pomoli in ottone massiccio Niedźwieccy.",
     skip: "Vai al catalogo", menu: "Menu", language: "Lingua", navHome: "Home", navCollection: "Collezione", navB2b: "Partnership B2B", navContact: "Contatti",
     kicker: "CATALOGO ONLINE · 2026", title: "L’intera collezione. Un dettaglio dalla scelta giusta.", lead: "Esplora modelli, codici, misure e finiture. Apri una scheda per vederla in grande formato.", download: "Scarica il catalogo PDF", contact: "Richiedi la collezione",
-    finishesTitle: "Finiture", finishesLead: "Dall’ottone spazzolato al nero e alla patina antica.", browserKicker: "MODELLI E SCHEDE TECNICHE", browserTitle: "Scegli un modello", searchLabel: "Cerca modello o codice", searchPlaceholder: "Prova WINSOR o CH010", result: "Visualizzate {visible} schede su {total}", open: "Apri scheda", empty: "Nessun modello trovato. Prova un nome o un codice CH.",
+    finishesTitle: "Finiture", finishesLead: "Dall’ottone spazzolato al nero e alla patina antica.", browserKicker: "MODELLI E SCHEDE TECNICHE", browserTitle: "Scegli un modello", searchLabel: "Cerca modello o codice", searchPlaceholder: "WINSOR, CH010, 128 mm", result: "Visualizzate {visible} schede su {total}", open: "Apri scheda", empty: "Nessun modello trovato. Prova un nome o un codice CH.",
     ctaKicker: "PER DESIGNER · PRODUTTORI · DISTRIBUTORI", ctaTitle: "Servono campioni, un preventivo o aiuto nella scelta?", ctaButton: "Parliamo del progetto", whereToBuy: "Dove acquistare", askProduct: "Richiedi questo modello", rights: "Tutti i diritti riservati.", backTop: "Torna su", closeLabel: "Chiudi", prevLabel: "Modello precedente", nextLabel: "Modello successivo"
   }
 };
@@ -148,7 +148,71 @@ function preferredLanguage() {
 }
 
 function normalize(value) {
-  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/ł/g, "l");
+}
+
+// Separate entries for models sharing a sheet. Dimensions are hole centres (C), in mm.
+const catalogVariants = {
+  winsor: [["winsor ch010 ryflowany reling galka t", [96,128,168,192,224]]],
+  noah: [["noah diamond ch035 diamentowy fakturowany galka t", [64,96,128,160,192,224,320,416]]],
+  avery: [["avery ch034 reling kulisty", [96,128,160,192]]],
+  sam: [["sam ch036 diamentowy fakturowany t", [96,128,160,192,224,256,320,416]]],
+  gustav: [["gustav ch078 ryflowany diamentowy reling t", [64,96,128,160,192]]],
+  "lacock-mlotek": [
+    ["lacock mlotek hammer mlotkowany ch013 t", [64,96,128,160,192,224,320]],
+    ["lacock mlotek hammer mlotkowany ch014h galka", []],
+    ["lacock mlotek hammer mlotkowany ch018h polkolisty", []]
+  ],
+  cerne: [["cerne ch011 gladki t", [96,128,160,192,224,416]]],
+  david: [["david ch087 reling fakturowany t galka", [96,128,160,192,224,256,288]]],
+  duncan: [["duncan ch050 reling t", [96,128,192]]],
+  dover: [["dover ch016 fakturowany ryflowany t", [96,128,160,192,224]]],
+  eric: [["eric ch037 gladki", [96,128,160,192]]],
+  hugo: [["hugo ch080 reling diamentowy fakturowany t", [64,96,128,160,224,440,640,940]]],
+  vincent: [["vincent ch099 reling ryflowany t", [96,128,160,224]]],
+  carl: [["carl ch042 t", [64,96,128,160,192,224,256,320]]],
+  lukas: [["lukas ch081 t", [96,128,160,192,224,320]]],
+  andre: [["andre ch101 ryflowany galka", [96,128,160,192,256,320]]],
+  victor: [["victor ch102 ryflowany fakturowany reling galka t", [96,128,160,192,224,320]]],
+  ryan: [["ryan ch031 gladki galka", [64,96,128,192]]],
+  luke: [["luke ch033 profil krawedziowy", [32,64,96,128,160,224,320,416,512,672]]],
+  aosta: [["aosta ch052 ryflowany reling galka t", [96,128,192,256]]],
+  elle: [["elle ch057 ch058 galka gladki fakturowany", []]],
+  leo: [["leo ch032 galka", []]],
+  brink: [["brink ch100 krawedziowy", [64,96,128,160,224,256]]],
+  "frink-lynd-semicircle": [
+    ["frink ch015 krawedziowy", [40,96,128,256]],
+    ["lynd ch020 ch021 ch022 muszlowy cup shell", []],
+    ["semicircle ch018 polkolisty", [64]]
+  ],
+  tom: [["tom ch030 lukowy galka", [96,128]]],
+  adela: [["adela ch068 ch069 ch070 ch071 ch072 ch073 galka", [96,128]]]
+};
+
+function matchesCatalog(product, needle) {
+  if (!needle) return true;
+  const terms = needle.replace(/\bch[\s-]+(?=\d)/g, "ch")
+    .replace(/(\d)\s*mm\b/g, "$1").split(/[\s,;:]+/).filter(Boolean);
+  if (!terms.some(term => /^\d+$/.test(term)) &&
+      normalize(product.name + " " + product.code + " " + (product.aliases || "")).includes(needle)) return true;
+  const variants = catalogVariants[product.id] || [];
+  return variants.some(([tags, centres]) => {
+    const words = tags.split(" ");
+    if (centres.length || !words.includes("galka")) words.push("uchwyt", "uchwyty");
+    if (centres.length && !/krawedziowy|polkolisty/.test(tags)) words.push("podluzny");
+    if (terms.some(t => /^\d+$/.test(t)) && terms.some(t => /^(galk[ai]|t|knobs?)$/.test(t))) return false;
+    return terms.every(term => {
+      if (/^\d+$/.test(term)) return centres.includes(Number(term)) ||
+        (term.startsWith("0") && words.includes("ch" + term));
+      if (/^(rozstaw|otworow|montazowych|c|spacing)$/.test(term)) return centres.length > 0;
+      if (/^(meblow[eya]|mosiezn[eya]|z|litego|mosiadzu)$/.test(term)) return true;
+      if (/^(galk[ai]|knobs?)$/.test(term)) return words.includes("galka");
+      if (term === "relingi") return words.includes("reling");
+      if (term === "t") return words.includes("t");
+      const stem = term.replace(/^gladk(ie|i|a)$/, "gladk").replace(/(owan|ow|ist|ladki?|lukow|podluzn|diamentow|kulist)[aye]$/, "$1");
+      return words.some(word => word.startsWith(stem) || (stem.length >= 3 && word.includes(stem)));
+    });
+  });
 }
 
 function catalogImageAlt(product) {
@@ -236,7 +300,7 @@ function makeCard(product) {
 
 function renderProducts(query = "") {
   const needle = normalize(query.trim());
-  visibleProducts = products.filter((product) => normalize(`${product.name} ${product.code} ${product.aliases || ""}`).includes(needle));
+  visibleProducts = products.filter(product => matchesCatalog(product, needle));
   grid.replaceChildren(...visibleProducts.map(makeCard));
   const copy = catalogTranslations[currentLanguage];
   status.textContent = copy.result.replace("{visible}", visibleProducts.length).replace("{total}", products.length);
