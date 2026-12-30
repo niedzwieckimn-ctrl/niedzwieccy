@@ -133,6 +133,7 @@ const copy={
   "Richiedi il catalogo"
  ]
 };
+for(const [lang,name] of Object.entries({pl:'Klamki',en:'Door handles',de:'Türdrücker',fr:'Poignées de porte',it:'Maniglie per porte',es:'Manillas de puerta'}))copy[lang][8]=name;
 const use=()=>{
  const lang=document.documentElement.lang;
  const a=copy[lang]||copy.pl;

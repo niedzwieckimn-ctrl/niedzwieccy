@@ -1,5 +1,5 @@
 [build]
-  command = "node .hotel-build/assemble.cjs"
+  command = "node .hotel-build/assemble.cjs && node .okucia/build.cjs"
   publish = "."
 
 [[headers]]
