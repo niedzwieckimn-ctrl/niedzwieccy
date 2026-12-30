@@ -11,39 +11,53 @@ const $=id=>document.getElementById(id),img=h=>'/assets/okucia/'+h+'.jpg',dialog
 const cats=['klamki','galki','przesuwne','zamki','stopery','zawiasy','pochwyty'];
 const title=m=>m.id+(m.codes.some(x=>x.startsWith('A65'))?' · '+m.id.replace('A52','A65'):'');
 const url=(cat,m)=>'#'+cats[cat-5]+(m?'/'+encodeURIComponent(m.id):'');
-let current=0,t;
+const accessory=document.getElementById('main').hasAttribute('data-accessories');
+const sectionNames={"pl":["Akcesoria drzwiowe","Stopery, zawiasy, zamki i pochwyty"],"en":["Door accessories","Stops, hinges, locks and pulls"],"de":["Türzubehör","Türstopper, Scharniere, Schlösser und Griffe"],"es":["Accesorios para puertas","Topes, bisagras, cerraduras y tiradores"],"fr":["Accessoires de porte","Butées, charnières, serrures et poignées"],"it":["Accessori per porte","Fermaporta, cerniere, serrature e maniglioni"]};
+const order=[9,10,11,8,7,6];
+const finish=code=>code.split('-').find(part=>/^(MB|BB|AB|BN|BLK|Gold|White|Grey|BG|GM)$/.test(part));
+function options(m){return m.variants.length?m.variants.map(([v])=>v):[...new Set(m.codes.map(finish).filter(Boolean))]}
+function tile(m){
+ const wide=m.id.startsWith('TA')||m.id==='A52-06';
+ return '<a href="'+url(m.cat,m)+'"><figure><img class="'+(wide?'wide':'')+'" loading="lazy" src="'+img(m.cover)+'" alt="'+t[m.cat-4]+' '+m.id+'"></figure><h2>'+title(m)+'</h2><small>'+[...new Set(options(m).map(v=>v.split('-')[0]))].join(' · ')+'</small></a>'
+}
+let current=-1,t;
 function show(m){
- const name=title(m),has=m.variants.length;
+ const name=title(m),has=m.variants.length,values=options(m),choose=values.length>0;
  $('hwContent').innerHTML='<div class="hw-photo"><img src="'+img(m.cover)+'" alt="'+name+'"></div><div class="hw-info"><p class="hw-k">'+t[m.cat-4]+'</p><h2 id="hwName">'+name+'</h2>'+
- (has?'<label for="hwFinish">'+t[8]+'</label><select id="hwFinish">'+m.variants.map(([v])=>'<option>'+v+'</option>').join('')+'</select><img id="hwSample" alt="">':'')+
+ (choose?'<label for="hwFinish">'+t[8]+'</label><select id="hwFinish">'+values.map(v=>'<option>'+v+'</option>').join('')+'</select>'+(has?'<img id="hwSample" alt="">':''):'')+
  '<div id="hwCodes"></div><a id="hwMail" class="button button-primary">'+t[10]+'</a><h3>'+t[9]+'</h3>'+
  m.drawings.map((h,i)=>{const a=has?t[13]+' '+(i?'65 mm · '+t[14]:'52 mm'):'';return '<p>'+a+'</p><a target="_blank" rel="noopener" href="'+img(h)+'"><img loading="lazy" src="'+img(h)+'" alt="'+name+' '+t[9]+' '+a+'"></a>'}).join('')+'</div>';
  function select(){
- const v=has?$('hwFinish').value:'';
+ const v=choose?$('hwFinish').value:'';
  if(has){$('hwSample').src=img(m.variants.find(x=>x[0]===v)[1]);$('hwSample').alt=name+' '+v}
- const matches=m.codes.filter(x=>!has||x.replace(/^[ABC](52|65)H?-\d+-(?:(?:PA|PR|Key|\d*BK)-)?/,'')===v);
+ const matches=m.codes.filter(x=>!choose||(!has?finish(x)===v:x.replace(/^[ABC](52|65)H?-\d+-(?:(?:PA|PR|Key|\d*BK)-)?/,'')===v));
  $('hwCodes').innerHTML=matches.length?'<h3>'+t[12]+'</h3><ul>'+matches.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'';
  $('hwMail').href='mailto:biuro@niedzwieccy.com?subject='+encodeURIComponent(t[10]+' — '+name+' '+v);
  }
- if(has)$('hwFinish').onchange=select;
+ if(choose){$('hwFinish').value=values[0];$('hwFinish').onchange=select;}
  select();if(!dialog.open)dialog.showModal();dialog.scrollTop=0;
 }
 function render(){
  const lang=document.documentElement.lang;
  t=(copy[lang]||copy.pl).split('|');
  const [group,id]=location.hash.slice(1).split('/');
- const cat=Math.max(0,cats.indexOf(group))+5;
+ const cat=cats.includes(group)?cats.indexOf(group)+5:accessory?0:5;
+ const acc=sectionNames[lang][0],heading=cat?t[cat-4]:acc;
  const list=hardwareModels.filter(m=>m.cat===cat);
  const model=list.find(m=>encodeURIComponent(m.id)===id);
  $('hwBack').textContent=SiteNavigation.copy[lang].hotels;
- $('hwTitle').textContent=t[cat-4];$('hwLabel').textContent=t[0];$('hwAsk').textContent=t[10];$('hwClose').ariaLabel=t[11];
- document.title=(model?title(model)+' · ':'')+t[cat-4]+' · '+t[0]+' — Niedźwieccy';
+ $('hwTitle').textContent=heading;$('hwLabel').textContent=t[0];$('hwAsk').textContent=t[10];$('hwClose').ariaLabel=t[11];
+ document.title=(model?title(model)+' · ':'')+heading+' · '+t[0]+' — Niedźwieccy';
  document.querySelector('[property="og:title"]').content=document.title;
- document.querySelectorAll('meta[name="description"],meta[property="og:description"]').forEach(el=>el.content=t[0]+' Niedźwieccy. '+t.slice(1,8).join(', ')+'. '+t[9]+'.');
- $('hwNav').ariaLabel=t[0];$('hwNav').innerHTML=cats.map((k,i)=>'<a href="#'+k+'" '+(cat===i+5?'aria-current="page"':'')+'>'+t[i+1]+'</a>').join('');
+ document.querySelectorAll('meta[name="description"],meta[property="og:description"]').forEach(el=>el.content=t[0]+' Niedźwieccy. '+t.slice(accessory?2:1,8).join(', ')+'. '+t[9]+'.');
+ $('hwNav').ariaLabel=t[0];
+ const link=(href,label,active)=>'<a href="'+href+'" '+(active?'aria-current="page"':'')+'>'+label+'</a>';
+ const langQuery='?lang='+lang;
+ $('hwNav').innerHTML=link(accessory?'/klamki'+langQuery:'#klamki',t[1],cat===5)+link(accessory?'#akcesoria':'/akcesoria-drzwiowe'+langQuery,acc,!cat)+(accessory?order:[6,7,8,9,10,11]).map(k=>link('#'+cats[k-5],t[k-4],cat===k)).join('');
  if(current!==cat||$('hwGrid').lang!==lang){
  $('hwGrid').lang=lang;
- $('hwGrid').innerHTML=list.map(m=>'<a href="'+url(cat,m)+'"><figure><img class="'+(m.id.startsWith('TA')||m.id==='A52-06'?'wide':'')+'" loading="lazy" src="'+img(m.cover)+'" alt="'+t[cat-4]+' '+m.id+'"></figure><h2>'+title(m)+'</h2><small>'+[...new Set(m.variants.map(v=>v[0].split('-')[0]))].join(' · ')+'</small></a>').join('');
+ $('hwGrid').innerHTML=cat?list.map(tile).join(''):order.map(k=>'<h2 class="hw-section">'+link('#'+cats[k-5],t[k-4],false)+'</h2>'+hardwareModels.filter(m=>m.cat===k).map(tile).join('')).join('');
+ if(current!==-1&&current!==cat&&!model) $('hwTitle').scrollIntoView({block:'center'});
  }
  current=cat;
  if(model)show(model);else if(dialog.open)dialog.close();

@@ -4,3 +4,12 @@
 #hwContent{display:grid;grid-template-columns:44% 56%}.hw-photo{background:#f6f4f1;align-self:start;position:sticky;top:0}.hw-photo img{width:100%;max-height:92dvh;display:block;object-fit:contain}.hw-info{padding:3.75rem clamp(1.2rem,3vw,3rem);min-width:0}.hw-info select{font:inherit;background:white;color:inherit;width:100%;min-height:46px;padding:.5rem;border:1px solid #c9c1b6}.hw-info label{display:block;margin:1.4rem 0 .5rem}.hw-info img{display:block;width:100%;height:auto;margin:1rem 0}.hw-info ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,178px),1fr));gap:.3rem;font-size:.87rem;overflow-wrap:anywhere}.hw-info a.button{display:inline-flex;margin-top:1rem}.hardware #contact{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;border-top:1px solid #dbd3c7;margin-top:4rem;padding-top:2rem}.hardware #contact h2{margin-right:auto;font-size:2rem}
 @media(max-width:760px){.hw-head{padding-top:2rem}.hw-head p,.hw-head a{font-size:.7rem}#hwNav{gap:.65rem 1rem}#hwNav a{font-size:.89rem}#hwGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem .8rem}#hwContent{display:block}.hw-photo{position:static}.hw-photo img{max-height:39dvh}.hw-info{padding:1.5rem 1rem}.hw-info ul{font-size:.82rem}#hwGrid small{font-size:.72rem}.hardware #contact{display:grid;gap:1rem}}
 @media(prefers-reduced-motion:reduce){#hwGrid img{transition:none}}
+
+#hwGrid .hw-section{grid-column:1/-1;margin:1.2rem 0 -.5rem;font:400 clamp(1.65rem,2.7vw,2.7rem)/1.15 var(--serif);border-top:1px solid #ded7ce;padding-top:1.7rem}
+#hwGrid .hw-section:first-child{border:0;margin-top:0;padding-top:0}
+#hwGrid .hw-section a{display:inline-block;text-decoration:none}
+#hwGrid .hw-section a:hover{color:#866435}
+#hwGrid .hw-section a::after{content:" →";font-size:.72em;color:#866435}
+.hardware[data-accessories] #hwGrid figure{aspect-ratio:4/5}
+.hardware[data-accessories] #hwGrid figure:has(.wide){aspect-ratio:1.82}
+@media(max-width:760px){.hardware[data-accessories] h1{font-size:clamp(1.85rem,8vw,2.8rem);overflow-wrap:anywhere}#hwNav a{overflow-wrap:anywhere}.hardware[data-accessories] #hwGrid h2{font-size:1.1rem;line-height:1.3}}
