@@ -34,16 +34,26 @@ function show(m){
  const detail=stopDetails[document.documentElement.lang],floor=m.id<'DS004';
  const info=m.measure?'<p class="hw-detail">'+detail[floor?2:3]+'<br>'+m.measure+(floor?'':'<br>'+detail[0]+' Ø 50 mm')+(m.id==='DS001'?'<br>'+detail[1]:'')+'</p>':'';
  const name=title(m),has=m.variants.length,values=options(m),choose=values.length>0;
- $('hwContent').innerHTML='<div class="hw-photo'+(m.photos?' hw-selected':'')+'"><img id="hwMainImage" src="'+img(m.cover)+'" alt="'+name+'"></div><div class="hw-info"><p class="hw-k">'+t[m.cat-4]+'</p><h2 id="hwName">'+name+'</h2>'+info+
+ $('hwContent').innerHTML='<div class="hw-photo'+(m.photos?' hw-selected':'')+'"><img id="hwMainImage" '+(m.photos?'':'src="'+img(m.cover)+'"')+' alt="'+name+'"></div><div class="hw-info"><p class="hw-k">'+t[m.cat-4]+'</p><h2 id="hwName">'+name+'</h2>'+info+
  (choose?'<label for="hwFinish">'+t[8]+'</label><select id="hwFinish">'+values.map(v=>'<option>'+v+'</option>').join('')+'</select>'+(has?'<img id="hwSample" alt="">':''):'')+
  (m.scene?'<img id="hwDetailPicture" alt="">':'')+'<div id="hwCodes"></div><a id="hwMail" class="button button-primary">'+t[10]+'</a><h3>'+t[9]+'</h3>'+
  m.drawings.map((h,i)=>{const a=has?t[13]+' '+(i?'65 mm · '+t[14]:'52 mm'):'';return '<p>'+a+'</p><a target="_blank" rel="noopener" href="'+img(h)+'"><img loading="lazy" src="'+img(h)+'" alt="'+name+' '+t[9]+' '+a+'"></a>'}).join('')+'<div id="hwPairs"></div></div>';
+ function picture(id,hash,v){
+  const next=document.createElement('img');
+  next.id=id;
+  next.alt=hash?name+' '+v:'';
+  if(hash){
+   next.onerror=()=>{next.style.display='none'};
+   next.src=img(hash);
+  }else next.style.display='none';
+  $(id).replaceWith(next);
+ }
  function select(){
  const v=choose?$('hwFinish').value:'';
  if(has){$('hwSample').src=img(m.variants.find(x=>x[0]===v)[1]);$('hwSample').alt=name+' '+v}
  if(m.photos){
-  $('hwMainImage').src=img(m.photos[v]);$('hwMainImage').alt=name+' '+v;
-  if(m.scene){$('hwDetailPicture').src=img(m.scene[v]||m.cover);$('hwDetailPicture').alt=name+(m.scene[v]?' '+v:'')}
+  picture('hwMainImage',m.photos[v],v);
+  if(m.scene)picture('hwDetailPicture',m.scene[v],v);
   if(m.pairs)$('hwPairs').innerHTML=m.pairs[v].map(h=>'<a target="_blank" rel="noopener" href="'+img(h)+'"><img loading="lazy" src="'+img(h)+'" alt="'+name+' '+v+'"></a>').join('');
  }
  const matches=m.codes.filter(x=>!choose||(!has?finish(x)===v:x.replace(/^[ABC](52|65)H?-\d+-(?:(?:PA|PR|Key|\d*BK)-)?/,'')===v));
