@@ -1,0 +1,73 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Notify IndexNow after publication
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, time, urllib.request as http, xml.etree.ElementTree as ET
+          from pathlib import Path
+          from urllib.error import URLError
+          site = 'https://niedzwieccy.com/'
+          key = '1aa4234a838945a8bf2d50aea31fc557'
+          before = os.environ.get('BEFORE', '')
+          def git(*args):
+              return subprocess.check_output(['git', *args], text=True)
+          def urls(xml):
+              return {n.text for n in ET.fromstring(xml).findall('.//{*}loc')
+                      if re.fullmatch(r'https://niedzwieccy\.com/[a-z0-9-]*', n.text or '')}
+          current = urls(Path('sitemap.xml').read_bytes())
+          selected = set(current)
+          if re.fullmatch('[a-f0-9]{40}', before) and int(before, 16):
+              changed = set(git('diff','--no-renames','--name-only',before,'HEAD').splitlines())
+              if key + '.txt' not in changed:
+                  old = urls(git('show', before + ':sitemap.xml'))
+                  selected = old ^ current
+                  for u in current:
+                      path = u[len(site):] or 'index'
+                      if path+'.html' in changed or ('catalog.js' in changed and (path=='katalog' or path.startswith(('uchwyt','galka','galki')))):
+                          selected.add(u)
+                  for asset, page in [('script.js',''),('architect-page.js','dla-architektow')]:
+                      if asset in changed:
+                          selected.add(site+page)
+                  if 'page-copy.js' in changed:
+                      selected.update(current & {site,site+'partnerzy',site+'marka',site+'dla-architektow'})
+          if not selected:
+              print('No changed URLs')
+              raise SystemExit(0)
+          def read(path):
+              with http.urlopen(site+path, timeout=12) as res:
+                  return res.read()
+          time.sleep(45)
+          for attempt in range(12):
+              try:
+                  if read(key+'.txt').decode().strip()==key and urls(read('sitemap.xml'))==current:
+                      break
+              except (URLError, TimeoutError, ET.ParseError):
+                  pass
+              time.sleep(12)
+          else:
+              raise RuntimeError('Live key or sitemap not ready')
+          payload = dict(host='niedzwieccy.com',key=key,keyLocation=site+key+'.txt',urlList=sorted(selected))
+          req = http.Request('https://api.indexnow.org/indexnow', data=json.dumps(payload).encode(), headers={'Content-Type':'application/json; charset=utf-8'})
+          with http.urlopen(req,timeout=30) as res:
+              print('IndexNow HTTP',res.status,'URLs:',len(selected))
+              if res.status not in (200,202):
+                  raise RuntimeError(res.status)
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:
+                  print('IndexNow HTTP',res.status,'URLs:',len(selected),file=summary)
+          PY
