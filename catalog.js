@@ -3,7 +3,7 @@ const catalogTranslations = {
     metaTitle: "Uchwyty z mosiądzu do mebli i gałki | Niedźwieccy",
     metaDescription: "Porównaj uchwyty z mosiądzu i gałki meblowe. Sprawdź wymiary, rozstawy i wykończenia. Sprzedaż wyłącznie przez dystrybutorów. Zobacz, gdzie kupić.",
     skip: "Przejdź do katalogu", menu: "Menu", language: "Język", navHome: "Strona główna", navCollection: "Kolekcja", navB2b: "Współpraca B2B", navContact: "Kontakt",
-    kicker: "KATALOG ONLINE · 2026", title: "Pełna kolekcja. Jeden detal od właściwego wyboru.", lead: "Przeglądaj modele, kody, wymiary i warianty wykończeń. Kliknij kartę, aby zobaczyć ją w dużym formacie.", download: "Pobierz katalog PDF", contact: "Zapytaj o kolekcję",
+    kicker: "KATALOG ONLINE · 2026", title: "Uchwyty z mosiądzu i gałki meblowe", lead: "Porównaj uchwyty podłużne, krawędziowe i muszlowe oraz gałki z litego mosiądzu. Sprawdź wymiary, rozstaw otworów i wykończenia. Sprzedaż prowadzimy wyłącznie przez sieć dystrybutorów.", download: "Pobierz katalog PDF", contact: "Zapytaj o kolekcję",
     finishesTitle: "Wykończenia", finishesLead: "Od szczotkowanego mosiądzu po czerń i patynę.", browserKicker: "MODELE I KARTY TECHNICZNE", browserTitle: "Wybierz model", searchLabel: "Szukaj modelu lub kodu", searchPlaceholder: "Szukaj np. WINSOR lub CH010", result: "Wyświetlam {visible} z {total} kart", open: "Otwórz kartę", empty: "Nie znaleziono modelu. Spróbuj wpisać nazwę lub kod CH.",
     ctaKicker: "DLA PROJEKTANTÓW · PRODUCENTÓW · DYSTRYBUTORÓW", ctaTitle: "Potrzebujesz próbek, wyceny lub wsparcia w wyborze?", ctaButton: "Porozmawiajmy o projekcie", whereToBuy: "Gdzie kupić?", askProduct: "Zapytaj o ten model", rights: "Wszelkie prawa zastrzeżone.", backTop: "Na górę", closeLabel: "Zamknij", prevLabel: "Poprzedni model", nextLabel: "Następny model"
   },
@@ -128,6 +128,11 @@ function updateMetadata(copy) {
   const title = !model ? copy.metaTitle : currentLanguage === "pl" ? landingTitle
     : dialogTitle.textContent + " " + dialogCode.textContent + " | " + copy.metaTitle;
   const description = model && currentLanguage === "pl" ? landingDescription : copy.metaDescription;
+  const modelPL = model && currentLanguage === "pl";
+  document.querySelector('h1[data-catalog-i18n="title"]').textContent =
+    modelPL ? landingTitle.split(" | ")[0] : copy.title;
+  document.querySelector('p[data-catalog-i18n="lead"]').textContent =
+    modelPL ? landingDescription : copy.lead;
   document.title = title;
   document.querySelector('meta[name="description"]').content = description;
   document.querySelector('meta[property="og:title"]').content = title;
@@ -160,6 +165,7 @@ function applyLanguage(lang, updateUrl = false) {
   document.documentElement.lang = currentLanguage;
   updateMetadata(copy);
   document.querySelectorAll("[data-catalog-i18n]").forEach((element) => {
+    if (element.matches('h1[data-catalog-i18n="title"], p[data-catalog-i18n="lead"]')) return;
     const value = copy[element.dataset.catalogI18n];
     if (value) element.textContent = value;
   });
