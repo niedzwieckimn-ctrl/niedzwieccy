@@ -4,7 +4,7 @@ const SitePageCopy = {
     homeStoryBody: "Nasza historia zaczęła się w 1989 roku od zakładu stolarskiego założonego przez ojca. Przez produkcję mebli doszliśmy do własnej kolekcji uchwytów. Dziś skupiamy się na detalu z litego mosiądzu.",
     brandCta: "Poznaj naszą historię", partnersCta: "Znajdź dystrybutora", modelLink: "Zobacz model",
     brandMetaTitle: "O marce Niedźwieccy — historia i produkcja", brandMetaDescription: "Od zakładu stolarskiego założonego przez ojca w 1989 roku, przez meble, po kolekcję uchwytów. Poznaj historię i warsztat Niedźwieccy.",
-    partnersMetaTitle: "Partnerzy Niedźwieccy — dystrybutorzy i współpraca B2B", partnersMetaDescription: "Znajdź dystrybutora uchwytów Niedźwieccy w Polsce, Austrii i Niemczech. Poznaj możliwości współpracy B2B.",
+    partnersMetaTitle: "Gdzie kupić uchwyty z mosiądzu? Dystrybutorzy | Niedźwieccy", partnersMetaDescription: "Znajdź dystrybutora uchwytów i gałek z litego mosiądzu Niedźwieccy. Sprawdź adresy w Polsce, Austrii i Niemczech oraz zasady współpracy B2B.",
     originTitle: "Rodzinny zakład stolarski", originBody: "W 1989 roku ojciec założył firmę stolarską. To początek rodzinnej firmy i naszego doświadczenia w pracy z materiałem.",
     furnitureStage: "MEBLE", furnitureTitle: "Od warsztatu do mebli", furnitureBody: "Stolarstwo z czasem przerodziło się w produkcję mebli. Poznaliśmy znaczenie proporcji, funkcji i wykończenia.",
     handlesStage: "UCHWYTY", handlesTitle: "Własna kolekcja detali", handlesBody: "Doświadczenie zdobyte przy meblach doprowadziło nas do uchwytów i gałek z litego mosiądzu.",
