@@ -10,6 +10,36 @@
   </url>
   <url>
     <loc>https://niedzwieccy.com/katalog</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/cerne-bb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/winsor-bb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/carl-1.avif</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/andre-mb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/lukas-bb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/eric-bb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/tom-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/lacock-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/lacock-mlotek-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/frink-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/dover-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/semicircle-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/lynd-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/ryan-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/leo-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/luke-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/avery-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/noah-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/sam-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/duncan-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/aosta-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/elle-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/variants/adela-white-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/gustav-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/hugo-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/david-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/vincent-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/brink-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/victor-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/variants/elise-mb-1.jpg</image:loc></image:image>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -143,5 +173,14 @@
   <url><loc>https://niedzwieccy.com/piktogramy-wc</loc><image:image><image:loc>https://niedzwieccy.com/assets/wc/konturowe.jpg</image:loc></image:image><image:image><image:loc>https://niedzwieccy.com/assets/wc/pelne.jpg</image:loc></image:image></url>
   <url><loc>https://niedzwieccy.com/armatura-lazienkowa</loc><image:image><image:loc>https://niedzwieccy.com/assets/armatura/s5.jpg</image:loc></image:image></url>
   <url><loc>https://niedzwieccy.com/akcesoria-lazienkowe</loc><image:image><image:loc>https://niedzwieccy.com/assets/ba01/mb-series.jpg</image:loc></image:image></url>
-  <url><loc>https://niedzwieccy.com/uchwyty-meblowe</loc><image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/cerne-bb-1.jpg</image:loc></image:image></url>
+  <url>
+    <loc>https://niedzwieccy.com/uchwyty-meblowe</loc>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/cerne-bb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/winsor-bb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/carl-1.avif</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/andre-mb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/lukas-bb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/eric-bb-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://niedzwieccy.com/assets/uchwyty-meblowe/tom-1.jpg</image:loc></image:image>
+  </url>
 </urlset>
